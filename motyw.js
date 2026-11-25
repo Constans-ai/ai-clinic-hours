@@ -32,7 +32,7 @@
     if (m) czesci.push('motyw=' + m);
     return sciezka + (czesci.length ? '?' + czesci.join('&') : '') + hash;
   }
-  var STRONA = /^(\.\.\/)?(index\.html|eksperci\/[a-z-]+\.html|[a-z-]+\.html)([?#]|$)/;
+  var STRONA = /^((\.\.\/)*)(en\/)?((eksperci|experts)\/)?[a-z0-9-]+\.html([?#]|$)/;
   function linki() {
     var m = zAdresu();
     [].forEach.call(document.querySelectorAll('a[href]'), function (a) {
@@ -47,7 +47,8 @@
     if (meta) meta.setAttribute('content', KOLOR[m]);
     if (przycisk) {
       przycisk.setAttribute('aria-pressed', m === 'jasny' ? 'true' : 'false');
-      przycisk.setAttribute('title', m === 'jasny' ? 'Włącz ciemny wygląd' : 'Włącz jasny wygląd');
+      var en = root.getAttribute('lang') === 'en';
+      przycisk.setAttribute('title', m === 'jasny' ? (en ? 'Switch to the dark version' : 'Włącz ciemny wygląd') : (en ? 'Switch to the light version' : 'Włącz jasny wygląd'));
     }
   }
 

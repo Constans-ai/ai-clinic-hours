@@ -2,7 +2,7 @@
    e-mail to konfig.kontakt. Round 7 v5: local copy of _zasoby/dane.js (built from strona-beta/dane), edited for v5: price 1 000 zł netto, real LinkedIn URLs, no lines from client programmes, Piotr's AI product in the past tense. The shared _zasoby/dane.js stays untouched for v1 to v4. */
 window.AICH = {
  "konfig": {
-  "cena_netto": 1000,
+  "cena_netto": 800,
   "vat": 0.23,
   "kontakt": "piotr.bombol@constans.ai"
  },
@@ -80,7 +80,7 @@ window.AICH = {
      "bartek-lechowski"
     ]
    },
-   "cena_netto": 1000
+   "cena_netto": 800
   },
   {
    "slug": "bartek-lechowski",
@@ -146,7 +146,7 @@ window.AICH = {
      "piotr-bombol"
     ]
    },
-   "cena_netto": 1000
+   "cena_netto": 800
   },
   {
    "slug": "tomasz-kerber",
@@ -208,7 +208,7 @@ window.AICH = {
      "piotr-bombol"
     ]
    },
-   "cena_netto": 1000
+   "cena_netto": 800
   }
  ],
  "sytuacje": [
@@ -612,7 +612,7 @@ window.AICH = {
     "60 minut online, w cztery oczy",
     "Bez nagrywania",
     "Notatka w ciągu godziny",
-    "1 000 zł netto, faktura VAT"
+    "800 zł netto, faktura VAT"
    ],
    "notatka_nad": "Tak kończy się rozmowa. Przykład, sprawa wymyślona",
    "notatka_prowadzi": "Taką sprawę prowadzi",

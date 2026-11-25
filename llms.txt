@@ -1,6 +1,6 @@
 # AI Clinic Hours (Dyżury AI)
 
-> Prywatne rozmowy 1:1 online dla zarządów, dyrektorów i właścicieli firm: 60 minut w cztery oczy z ekspertem AI, którego lider wybiera z imienia i nazwiska. Bez nagrywania. Po rozmowie notatka na jedną stronę w ciągu godziny, tylko dla osoby, która rozmawiała. Cena: 1 000 zł netto (1 230 zł brutto) za rozmowę. Prowadzi Constans z Warszawy.
+> Prywatne rozmowy 1:1 online dla zarządów, dyrektorów i właścicieli firm: 60 minut w cztery oczy z ekspertem AI, którego lider wybiera z imienia i nazwiska. Bez nagrywania. Po rozmowie notatka na jedną stronę w ciągu godziny, tylko dla osoby, która rozmawiała. Cena: 800 zł netto (984 zł brutto) za rozmowę. Prowadzi Constans z Warszawy.
 
 ## Usługa
 
@@ -8,7 +8,7 @@
 - Przy rezerwacji lider pisze jedno zdanie: co chce móc powiedzieć albo zrobić po rozmowie, i komu.
 - Rozmowy nie są nagrywane. Notatnik AI tylko wtedy, gdy obie strony się zgodzą.
 - W ostatnich pięciu minutach ekspert pisze z liderem notatkę na jedną stronę; lider dostaje ją w ciągu godziny.
-- Cena: 1 000 zł netto (1 230 zł brutto), faktura VAT, przelew najpóźniej dobę przed rozmową. Bez pakietów i abonamentu.
+- Cena: 800 zł netto (984 zł brutto), faktura VAT, przelew najpóźniej dobę przed rozmową. Bez pakietów i abonamentu.
 - Ekspert może odmówić w ciągu 24 godzin od rezerwacji, gdy godzina nie pomoże albo zachodzi konflikt interesów; wtedy zwrot całej kwoty.
 - Bezpłatne przełożenie albo odwołanie do 24 godzin przed rozmową.
 - Umowa o poufności (NDA) na życzenie, podpisana przed rozmową.
@@ -22,3 +22,4 @@
 ## Strony
 
 - [Strona główna](https://constans-ai.github.io/ai-clinic-hours/): jak działa rozmowa, pytania liderów, przykładowa notatka, eksperci i cena.
+- [English version](https://constans-ai.github.io/ai-clinic-hours/en/): the same site in English.
