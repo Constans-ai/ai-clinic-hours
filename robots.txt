@@ -1,3 +1,4 @@
-# Zamknięta beta: strona poza wyszukiwarkami. Zmień konfig.indeksowanie w dane/strona.toml.
+# AI Clinic Hours: zamknięta wersja beta, strona poza wyszukiwarkami.
+# Przełącznik: INDEKSOWANIE w gen/profile.py (z nim także meta robots na stronach).
 User-agent: *
 Disallow: /

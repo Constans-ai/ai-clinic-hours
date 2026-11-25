@@ -1,0 +1,325 @@
+/* Dyżury AI, round 7 v5: the expert profile pages (eksperci/<slug>.html), loaded after styl.css.
+   styl.css gives both colour versions (granat default, ?motyw=jasny), the masthead, the buttons, the footer and
+   the background house (.tlo-dom, .dom, .dom-tel). Everything here is new and starts with p-, apart from a few
+   overrides scoped to .profil-strona. Inter is the site's voice; Playfair Display is the human voice (the
+   expert's name, the leader's words). Orange stays on the lit window only. */
+
+.profil-strona {
+  --p-portret: 340px;                 /* the hero portrait (4 : 5) */
+  --p-tekst: 520px;                   /* the hero text column */
+  --p-luka: 48px;
+  --p-lewa: calc(var(--p-portret) + var(--p-luka) + var(--p-tekst));
+  --p-okno-ekran: .52;                /* the lit window's height on the first screen, share of the viewport */
+  --p-sekcja: clamp(80px, 9vw, 128px);
+  --p-maska-pas: 120px;               /* how softly the house fades in beside the hero block */
+  --p-kol: calc(var(--p-lewa) + 80px); /* the reading column below the hero; the house keeps the right side */
+}
+
+/* ---------------------------------------------------------------- the house behind the page */
+/* Kept clean behind the hero's portrait and text (and the same band of every section below), so text never
+   sits on line work; it fades in to the right of that block, where the lit window stands. */
+.profil-strona .tlo-dom {
+  --p-maska: calc(max(var(--bok), (100vw - var(--max)) / 2) + var(--p-lewa) + 16px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 120px), linear-gradient(to right, transparent var(--p-maska), #000 calc(var(--p-maska) + var(--p-maska-pas)));
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to bottom, transparent 0, #000 120px), linear-gradient(to right, transparent var(--p-maska), #000 calc(var(--p-maska) + var(--p-maska-pas)));
+  mask-composite: intersect;
+}
+.profil-strona .dom { transform: translateY(calc(var(--p-okno-ekran) * 100vh - var(--okno-y) * 100%)); }
+
+/* ---------------------------------------------------------------- shared */
+.p-kolumna { max-width: var(--p-kol); }
+/* the footer stands on clean ground: the house never runs behind its small type */
+.profil-strona .stopka { position: relative; background: var(--tlo); }
+.p-sekcja { padding-top: var(--p-sekcja); }
+.p-g { max-width: 800px; margin-bottom: clamp(30px, 3.6vw, 48px); }
+.p-lead { margin-top: 14px; font-size: 18px; line-height: 1.55; color: var(--tekst-2); max-width: 60ch; }
+.p-et, .p-h3, .p-h-maly, .p-sprawa-t {
+  font-size: 12px; font-weight: 600; letter-spacing: .14em; line-height: 1.45; text-transform: uppercase; color: var(--cichy);
+}
+.p-et { font-size: 11.5px; letter-spacing: .13em; }
+.p-termin { margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--cichy); }
+.p-termin time { color: var(--tekst); font-weight: 500; }
+.p-termin[hidden] { display: none; }
+
+/* ---------------------------------------------------------------- hero */
+.p-hero { position: relative; padding: 2px 0 clamp(40px, 6vh, 80px); }
+.p-sciezka ol { display: flex; flex-wrap: wrap; align-items: baseline; font-size: 13.5px; line-height: 1.5; color: var(--cichy); }
+.p-sciezka li + li::before { content: '/'; padding: 0 10px; color: var(--linia-mocna); }
+.p-sciezka a { color: var(--cichy); text-decoration: none; transition: color .15s; }
+.p-sciezka a:hover { color: var(--tekst); text-decoration: underline; text-underline-offset: 4px; }
+.p-sciezka [aria-current] { color: var(--tekst-2); }
+
+.p-hero-siatka {
+  margin-top: clamp(22px, 3.2vh, 40px);
+  display: grid; grid-template-columns: var(--p-portret) minmax(0, var(--p-tekst)); column-gap: var(--p-luka);
+  align-items: start;
+}
+.p-portret { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--tlo-pas); }
+.p-obszar { font-size: 12px; font-weight: 600; letter-spacing: .14em; line-height: 1.4; text-transform: uppercase; color: var(--cichy); }
+.p-imie {
+  margin-top: 12px; font-family: var(--serif); font-weight: 600;
+  font-size: clamp(44px, 4.2vw, 60px); line-height: 1.04; letter-spacing: -.012em; color: var(--tekst);
+}
+/* „Partner Constans.” and the hardest credential: the second line of the name block */
+.p-rola { margin-top: 12px; max-width: 32em; font-size: 16.5px; line-height: 1.5; color: var(--tekst-2); }
+.p-jednym { margin-top: 20px; font-size: clamp(18px, 1.4vw, 20px); line-height: 1.55; color: var(--tekst-2); max-width: 31em; }
+.p-liczby {
+  margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--linia);
+  display: grid; grid-template-columns: repeat(var(--p-n, 3), minmax(0, 1fr)); column-gap: 28px;
+}
+.p-liczba {
+  display: block; font-weight: 650; font-size: clamp(25px, 2.1vw, 31px); line-height: 1.08; letter-spacing: -.025em;
+  white-space: nowrap; font-feature-settings: 'tnum', 'kern'; color: var(--tekst);
+}
+.p-liczba-opis { display: block; margin-top: 7px; font-size: 14px; line-height: 1.45; color: var(--cichy); }
+.p-rezerwacja { margin-top: 28px; }
+.p-cena { margin-top: 12px; font-size: 15px; line-height: 1.45; color: var(--cichy); }
+.p-cena strong { font-weight: 600; color: var(--tekst); }
+.p-in-w { margin-top: 14px; }
+.p-in { display: inline-flex; align-items: center; gap: 9px; font-size: 15px; color: var(--tekst); text-decoration: none; }
+.p-in span { text-decoration: underline; text-decoration-color: var(--linia-mocna); text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.p-in:hover span { text-decoration-color: currentColor; }
+.p-in svg { width: 18px; height: 18px; color: var(--cichy); }
+.p-in rect, .p-in path { fill: none; stroke: currentColor; stroke-width: 1.15; stroke-linecap: round; }
+.p-in circle { fill: currentColor; stroke: currentColor; stroke-width: .6; }
+
+/* ---------------------------------------------------------------- W skrócie: the paragraph search engines quote */
+.p-skrot { padding-top: clamp(40px, 5vw, 72px); }
+.p-skrot-w { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); column-gap: clamp(32px, 4vw, 64px); }
+.p-h-maly { padding-top: 22px; border-top: 1px solid var(--linia-mocna); }
+.p-skrot-tresc { padding-top: 18px; border-top: 1px solid var(--linia-mocna); }
+.p-skrot-akapit { font-size: clamp(21px, 1.75vw, 25px); line-height: 1.5; letter-spacing: -.008em; color: var(--tekst); max-width: 38em; }
+
+/* ---------------------------------------------------------------- Doświadczenie */
+.p-dw-w { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: clamp(32px, 5vw, 80px); align-items: start; }
+.p-fakty { margin-top: 28px; border-top: 1px solid var(--linia); }
+.p-fakty > div { padding: 12px 0 13px; border-bottom: 1px solid var(--linia); }
+.p-fakty dt { font-size: 11.5px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: var(--cichy); }
+.p-fakty dd { margin-top: 4px; font-size: 16px; line-height: 1.5; color: var(--tekst-2); }
+.p-stan { margin-top: 14px; font-size: 13.5px; color: var(--cichy); }
+.p-dowody { border-top: 1px solid var(--linia-mocna); }
+.p-dowody li {
+  padding: 18px 0 19px; border-bottom: 1px solid var(--linia);
+  font-size: clamp(18.5px, 1.45vw, 21px); line-height: 1.45; letter-spacing: -.006em; color: var(--tekst);
+}
+.p-dw-tresc .p-h3 { margin: 44px 0 10px; }
+.p-droga { border-top: 1px solid var(--linia-mocna); }
+.p-droga li { padding: 13px 0 14px; border-bottom: 1px solid var(--linia); }
+.p-droga-g { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
+.p-firma { font-weight: 600; font-size: 17px; line-height: 1.4; color: var(--tekst); }
+.p-lata { font-size: 14.5px; color: var(--cichy); font-variant-numeric: tabular-nums; }
+.p-stanowisko { display: block; margin-top: 3px; font-size: 15.5px; line-height: 1.5; color: var(--tekst-2); }
+.p-stanowisko.p-sam { margin-top: 0; font-size: 16.5px; color: var(--tekst); }
+
+/* ---------------------------------------------------------------- Z czym przyjść */
+.p-sprawy { border-top: 1px solid var(--linia-mocna); }
+.p-sprawa {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(32px, 5vw, 80px);
+  padding: 28px 0 32px; border-bottom: 1px solid var(--linia);
+}
+.p-cytat {
+  margin-top: 12px; font-family: var(--serif); font-style: italic; font-weight: 500;
+  font-size: clamp(20px, 1.6vw, 23px); line-height: 1.4; letter-spacing: -.003em; color: var(--tekst); text-indent: -.36em;
+}
+.p-dlaczego { margin-bottom: 18px; font-size: 16px; line-height: 1.55; color: var(--tekst-2); }
+.p-dlaczego .p-et { display: block; margin-bottom: 5px; }
+.p-sprawa-p > .p-et { margin-bottom: 6px; }
+.p-masz li { position: relative; padding: 8px 0 9px 22px; border-top: 1px solid var(--linia); font-size: 16.5px; line-height: 1.5; color: var(--tekst-2); }
+.p-masz li:first-child { border-top: 0; padding-top: 2px; }
+.p-masz li::before { content: ''; position: absolute; left: 2px; top: 1.3em; width: 9px; height: 1px; background: var(--cichy); }
+.p-masz li:first-child::before { top: calc(1.3em - 6px); }
+.p-takze { margin-top: 44px; }
+.p-takze ul {
+  margin-top: 12px; border-top: 1px solid var(--linia);
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); column-gap: 36px;
+}
+.p-takze li { padding: 14px 0 15px; border-bottom: 1px solid var(--linia); }
+.p-takze a {
+  font-weight: 600; font-size: 16.5px; line-height: 1.4; color: var(--tekst);
+  text-decoration: underline; text-decoration-color: var(--linia-mocna); text-underline-offset: 4px;
+}
+.p-takze a:hover { text-decoration-color: currentColor; }
+.p-takze span { display: block; margin-top: 4px; font-size: 15px; line-height: 1.5; color: var(--cichy); }
+
+/* ---------------------------------------------------------------- Jak wygląda godzina (a band, as on the main page) */
+.p-godzina { margin-top: var(--p-sekcja); padding-bottom: var(--p-sekcja); background: var(--tlo-pas); }
+.p-godzina > .strona > .p-h3 { margin-bottom: 10px; }
+.p-jak { margin-bottom: 44px; max-width: 760px; border-top: 1px solid var(--linia); }
+.p-jak li { padding: 12px 0 13px; border-bottom: 1px solid var(--linia); font-size: 17px; line-height: 1.5; color: var(--tekst-2); }
+.p-kroki { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 32px; }
+.p-krok { padding-top: 18px; border-top: 1px solid var(--linia-mocna); }
+.p-krok-nr { font-size: 13px; font-weight: 600; color: var(--cichy); font-variant-numeric: tabular-nums; }
+.p-krok h3 { margin-top: 12px; font-size: 20px; font-weight: 650; line-height: 1.25; letter-spacing: -.015em; }
+.p-krok p:not(.p-krok-nr) { margin-top: 8px; font-size: 16px; line-height: 1.55; color: var(--tekst-2); }
+/* the expert's own description of the hour (content file), in place of the four general steps */
+.p-kroki-wlasne { grid-template-columns: repeat(var(--p-k, 3), minmax(0, 1fr)); column-gap: clamp(28px, 3.4vw, 48px); }
+.p-kroki-wlasne .p-krok p.p-krok-zd { margin-top: 12px; font-size: clamp(17px, 1.35vw, 19px); line-height: 1.5; color: var(--tekst); }
+.p-cena-blok {
+  margin-top: clamp(48px, 6vw, 80px); padding-top: 26px; border-top: 1px solid var(--linia-mocna);
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(32px, 6vw, 96px);
+}
+.p-kwota { margin-top: 10px; font-weight: 650; font-size: clamp(44px, 4.4vw, 64px); line-height: 1; letter-spacing: -.035em; white-space: nowrap; font-feature-settings: 'tnum', 'kern'; }
+.p-kwota span { font-size: .3em; font-weight: 500; letter-spacing: 0; color: var(--cichy); margin-left: .15em; }
+.p-kwota-b { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--tekst-2); }
+.p-zasady > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 5fr); column-gap: 28px; padding: 14px 0 16px; border-top: 1px solid var(--linia); }
+.p-zasady > div:first-child { border-top: 0; padding-top: 4px; }
+.p-zasady dt { font-weight: 650; font-size: 16.5px; line-height: 1.4; }
+.p-zasady dd { font-size: 16.5px; line-height: 1.55; color: var(--tekst-2); }
+
+/* ---------------------------------------------------------------- Kiedy lepiej iść do kogoś innego */
+.p-inni-w { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: clamp(32px, 6vw, 96px); align-items: start; }
+.p-inni-tekst { margin-top: 18px; font-size: clamp(19px, 1.5vw, 21px); line-height: 1.55; color: var(--tekst-2); max-width: 34em; }
+.p-zamiast { padding-top: 6px; }
+.p-zamiast .p-et { margin-bottom: 10px; }
+.p-zamiast ul { border-top: 1px solid var(--linia-mocna); }
+.p-zamiast li { border-bottom: 1px solid var(--linia); }
+.p-osoba {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 18px; align-items: start;
+  padding: 16px 0 18px; color: var(--tekst); text-decoration: none;
+}
+.p-osoba-foto { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--tlo-pas); }
+.p-osoba-imie {
+  display: inline; font-family: var(--serif); font-weight: 600; font-size: 22px; line-height: 1.25;
+  text-decoration: underline; text-decoration-color: var(--linia-mocna); text-decoration-thickness: 1px; text-underline-offset: 5px;
+}
+.p-osoba:hover .p-osoba-imie { text-decoration-color: currentColor; }
+.p-osoba-obszar { display: block; margin-top: 6px; font-size: 11.5px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: var(--cichy); }
+.p-osoba-zdanie { display: block; margin-top: 8px; font-size: 15.5px; line-height: 1.5; color: var(--tekst-2); }
+
+/* ---------------------------------------------------------------- Pytania */
+.p-pytania-w { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: clamp(32px, 5vw, 80px); align-items: start; }
+.p-pytania h2, .p-pozostali h2, .p-inni h2 { font-size: clamp(26px, 2.4vw, 34px); line-height: 1.15; }
+.p-faq { border-top: 1px solid var(--linia-mocna); border-bottom: 1px solid var(--linia); }
+.p-faq details + details { border-top: 1px solid var(--linia); }
+.p-faq summary {
+  list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; gap: 24px;
+  padding: 18px 0 19px; font-weight: 600; font-size: 18.5px; line-height: 1.35; letter-spacing: -.01em;
+}
+.p-faq summary::-webkit-details-marker { display: none; }
+.p-faq summary::after {
+  content: ''; flex: none; width: 13px; height: 13px; align-self: center; opacity: .8;
+  background:
+    linear-gradient(var(--cichy), var(--cichy)) center / 13px 1.2px no-repeat,
+    linear-gradient(var(--cichy), var(--cichy)) center / 1.2px 13px no-repeat;
+}
+.p-faq details[open] summary::after { background-size: 13px 1.2px, 1.2px 0; }
+.p-faq details p { padding: 0 0 22px; max-width: 62ch; font-size: 17px; line-height: 1.6; color: var(--tekst-2); }
+
+/* ---------------------------------------------------------------- the closing button */
+.p-koniec-w { padding-top: 28px; border-top: 1px solid var(--linia-mocna); }
+.p-koniec h2 { max-width: 16em; font-size: clamp(34px, 4vw, 54px); line-height: 1.08; letter-spacing: -.032em; }
+.p-koniec-tekst { margin-top: 16px; max-width: 34em; font-size: 18px; line-height: 1.55; color: var(--tekst-2); }
+.p-koniec-przycisk { margin-top: 28px; }
+.p-koniec .p-termin { margin-top: 12px; }
+
+/* ---------------------------------------------------------------- Pozostali eksperci */
+.p-pozostali { padding-bottom: var(--p-sekcja); }
+.p-pozostali h2 { margin-bottom: 26px; }
+.p-karty { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(24px, 3vw, 48px); }
+.p-karta {
+  display: grid; grid-template-columns: 132px minmax(0, 1fr); column-gap: 22px; align-items: start;
+  padding-top: 22px; border-top: 1px solid var(--linia-mocna);
+}
+.p-karta-foto img { width: 132px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--tlo-pas); }
+.p-karta-imie { font-family: var(--serif); font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -.005em; }
+.p-karta-imie a { color: var(--tekst); text-decoration: none; }
+.p-karta-imie a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.p-karta-obszar { margin-top: 6px; font-size: 11.5px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: var(--cichy); }
+.p-karta-dowod { margin-top: 12px; font-size: 15.5px; line-height: 1.5; color: var(--tekst-2); }
+.p-karta-link { display: inline-block; margin-top: 12px; font-size: 15px; }
+
+/* the three profiles, once more, at the foot of the page */
+.p-stopka-eksperci {
+  display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--linia);
+}
+.p-stopka-eksperci a { color: var(--tekst); text-decoration: none; }
+.p-stopka-eksperci a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* ---------------------------------------------------------------- narrower laptops */
+@media (max-width: 1280px) and (min-width: 1101px) {
+  .profil-strona { --p-portret: 300px; --p-tekst: 500px; --p-luka: 44px; }
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  .profil-strona { --p-portret: 236px; --p-tekst: 430px; --p-luka: 36px; --p-maska-pas: 110px; }
+  .p-imie { font-size: 42px; }
+  .p-jednym { font-size: 17.5px; }
+  .p-liczby { column-gap: 20px; }
+  .p-liczba { font-size: 24px; }
+  .p-kroki { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; }
+  .p-kroki-wlasne { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+  .p-kroki-wlasne .p-krok { display: grid; grid-template-columns: 32px minmax(0, 1fr); padding: 14px 0 16px; }
+  .p-kroki-wlasne .p-krok p.p-krok-zd { margin-top: 0; }
+  .p-cena-blok { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
+  .p-sprawa { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .p-inni-w { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* ---------------------------------------------------------------- phones */
+@media (max-width: 760px) {
+  .profil-strona { --p-sekcja: 64px; --dom-tel: .18; }
+  .p-hero { overflow: clip; padding-bottom: 36px; }
+  .p-skrot { padding-top: 28px; }
+  .p-sciezka ol { font-size: 13px; }
+  .p-sciezka li + li::before { padding: 0 8px; }
+  /* portrait beside the name; the rest full width */
+  .p-hero-siatka { margin-top: 16px; grid-template-columns: 108px minmax(0, 1fr); column-gap: 18px; }
+  .p-hero-tekst { display: contents; }
+  .p-portret { grid-column: 1; grid-row: 1 / span 2; width: 108px; }
+  .p-kto { display: contents; }
+  .p-obszar { grid-column: 2; grid-row: 1; align-self: end; }
+  .p-imie { grid-column: 2; grid-row: 2; align-self: start; }
+  .p-rola, .p-jednym, .p-liczby, .p-rezerwacja, .p-termin, .p-in-w { grid-column: 1 / -1; }
+  .p-obszar { font-size: 10.5px; letter-spacing: .11em; }
+  .p-imie { margin-top: 8px; font-size: clamp(28px, 8.4vw, 34px); line-height: 1.06; }
+  .p-rola { margin-top: 16px; font-size: 15px; line-height: 1.45; }
+  .p-jednym { margin-top: 10px; font-size: 16.5px; line-height: 1.5; }
+  .p-liczby { margin-top: 14px; padding-top: 0; border-top: 0; grid-template-columns: minmax(0, 1fr); }
+  .p-liczby li { display: grid; grid-template-columns: 5.6em minmax(0, 1fr); column-gap: 12px; align-items: baseline; padding: 8px 0 9px; border-top: 1px solid var(--linia); }
+  .p-liczby li:last-child { border-bottom: 1px solid var(--linia); }
+  .p-liczba { font-size: 19px; }
+  .p-liczba-opis { margin-top: 0; font-size: 14px; line-height: 1.4; }
+  .p-rezerwacja { margin-top: 18px; }
+  .p-rezerwacja .przycisk { display: block; padding: 17px 20px; }
+  .p-cena { margin-top: 9px; font-size: 14px; }
+  .p-termin { margin-top: 4px; font-size: 14px; }
+  .p-in-w { margin-top: 10px; }
+
+  .p-skrot-w, .p-dw-w, .p-inni-w, .p-pytania-w { grid-template-columns: minmax(0, 1fr); }
+  .p-h-maly { padding-top: 0; border-top: 0; margin-bottom: 12px; }
+  .p-skrot-tresc { padding-top: 16px; }
+  .p-skrot-akapit { font-size: 19px; line-height: 1.5; }
+  .p-fakty { margin-top: 20px; }
+  .p-dw-tresc { margin-top: 32px; }
+  .p-dowody li { padding: 15px 0 16px; font-size: 17.5px; }
+  .p-lead { font-size: 17px; }
+  .p-sprawa { grid-template-columns: minmax(0, 1fr); row-gap: 18px; padding: 22px 0 24px; }
+  .p-cytat { font-size: 19.5px; }
+  .p-masz li { font-size: 16px; }
+  .p-kroki { grid-template-columns: minmax(0, 1fr); row-gap: 26px; }
+  .p-kroki-wlasne { row-gap: 0; }
+  .p-kroki-wlasne .p-krok { display: grid; grid-template-columns: 28px minmax(0, 1fr); padding: 14px 0 16px; }
+  .p-kroki-wlasne .p-krok p.p-krok-zd { margin-top: 0; font-size: 17px; }
+  .p-krok h3 { margin-top: 8px; font-size: 19px; }
+  .p-cena-blok { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
+  .p-zasady > div { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
+  .p-kwota { font-size: 50px; }
+  .p-zamiast { margin-top: 28px; padding-top: 0; }
+  .p-osoba-imie { font-size: 20px; }
+  .p-pytania h2 { margin-bottom: 18px; }
+  .p-faq summary { font-size: 17px; padding: 17px 0 18px; }
+  .p-koniec h2 { font-size: clamp(29px, 8vw, 36px); max-width: 12em; }
+  .p-koniec-tekst { font-size: 16.5px; }
+  .p-koniec .przycisk { padding: 17px 24px; }
+  .p-karty { grid-template-columns: minmax(0, 1fr); }
+  .p-karta { grid-template-columns: 96px minmax(0, 1fr); column-gap: 16px; padding: 20px 0 22px; border-top: 1px solid var(--linia); }
+  .p-karta:last-child { border-bottom: 1px solid var(--linia); }
+  .p-karta-foto img { width: 96px; }
+  .p-karta-imie { font-size: 21px; }
+  .p-stopka-eksperci { gap: 6px 20px; }
+}
+@media (max-width: 380px) {
+  .p-hero-siatka { grid-template-columns: 96px minmax(0, 1fr); column-gap: 16px; }
+  .p-portret { width: 96px; }
+  .p-imie { font-size: 28px; }
+}

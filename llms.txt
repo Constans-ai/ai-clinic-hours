@@ -1,0 +1,24 @@
+# AI Clinic Hours (Dyżury AI)
+
+> Prywatne rozmowy 1:1 online dla zarządów, dyrektorów i właścicieli firm: 60 minut w cztery oczy z ekspertem AI, którego lider wybiera z imienia i nazwiska. Bez nagrywania. Po rozmowie notatka na jedną stronę w ciągu godziny, tylko dla osoby, która rozmawiała. Cena: 1 000 zł netto (1 230 zł brutto) za rozmowę. Prowadzi Constans z Warszawy.
+
+## Usługa
+
+- Rozmowa online w Google Meet, do 60 minut, z jednym ekspertem wybranym przez lidera.
+- Przy rezerwacji lider pisze jedno zdanie: co chce móc powiedzieć albo zrobić po rozmowie, i komu.
+- Rozmowy nie są nagrywane. Notatnik AI tylko wtedy, gdy obie strony się zgodzą.
+- W ostatnich pięciu minutach ekspert pisze z liderem notatkę na jedną stronę; lider dostaje ją w ciągu godziny.
+- Cena: 1 000 zł netto (1 230 zł brutto), faktura VAT, przelew najpóźniej dobę przed rozmową. Bez pakietów i abonamentu.
+- Ekspert może odmówić w ciągu 24 godzin od rezerwacji, gdy godzina nie pomoże albo zachodzi konflikt interesów; wtedy zwrot całej kwoty.
+- Bezpłatne przełożenie albo odwołanie do 24 godzin przed rozmową.
+- Umowa o poufności (NDA) na życzenie, podpisana przed rozmową.
+
+## Eksperci
+
+- [Piotr Bombol](https://constans-ai.github.io/ai-clinic-hours/eksperci/piotr-bombol.html): Strategia i decyzje. Piotr Bombol, partner Constans, pomaga zarządom ustalić, od czego zacząć z AI, ile na to wydać i czego jeszcze nie obiecywać. W AI Clinic Hours prowadzi rozmowy 1:1 o strategii AI, pilotażach i budżecie. Przez ponad 13 lat pracował w usługach profesjonalnych, między innymi w Deloitte i DDB. Zbudował od zera i sprzedał agencję, która urosła do 35 osób, a potem współtworzył produkt AI, z którego korzystało ponad 50 000 osób w ponad 80 krajach.
+- [Bartek Lechowski](https://constans-ai.github.io/ai-clinic-hours/eksperci/bartek-lechowski.html): Zespół i zmiana. Bartek Lechowski, partner Constans, odpowiada za adopcję AI w zespołach klientów: za to, żeby ludzie zaczęli korzystać z narzędzi, które firma już ma. W AI Clinic Hours prowadzi rozmowy 1:1 z liderami i zarządami o zespołach, które nie korzystają z AI, o obawach ludzi i o drugim podejściu po nieudanym wdrożeniu. Przez ponad 18 lat pracował na najwyższych stanowiskach w IKEA, Danone, Mars, PLAY i Empiku, a jako członek zarządu IKEA Retail Polska odpowiadał za biznes o przychodach ponad 540 mln euro rocznie.
+- [Tomasz Kerber](https://constans-ai.github.io/ai-clinic-hours/eksperci/tomasz-kerber.html): Technologia i dane. Tomasz Kerber, partner Constans, buduje rozwiązania AI, które działają na danych i w systemach klientów, prowadzi software house i pracuje jako architekt IT. W AI Clinic Hours prowadzi rozmowy 1:1 o ofertach dostawców AI, wyborze między kupnem a budową, kosztach AI i o tym, co powiedzieć IT. Od ponad 15 lat pracuje w IT dla bankowości i płatności, przy systemach dla Mastercard, Commerzbank i Nexi. Pracował przy systemach płatności, które przetworzyły miliardy transakcji.
+
+## Strony
+
+- [Strona główna](https://constans-ai.github.io/ai-clinic-hours/): jak działa rozmowa, pytania liderów, przykładowa notatka, eksperci i cena.
