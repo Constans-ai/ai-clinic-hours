@@ -41,6 +41,8 @@
       prev = t;
       t = t.replace(/(^|[\s („« ])([aiouwzAIOUWZ]) /g, '$1$2' + NBSP);
     } while (t !== prev);
+    // the first word of a sentence never ends a line on its own (it stays with the next word)
+    t = t.replace(/([.!?…][”"»’)]?[ \u00a0]+)([^\s.!?…]+) (?=\S)/g, '$1$2' + NBSP);
     return t.replace(/(\d) (\d{3})/g, '$1' + NBSP + '$2').replace(/(\d) (zł|minut|dni|godzin|osób|tygodni|lat|mln)/g, '$1' + NBSP + '$2');
   }
   // Display questions: short prepositions stay with the next word, the last two words stay together.
@@ -82,12 +84,12 @@
 
   // Lines in the expert's own voice: first-person rephrasing of jednym_zdaniem (NOTATKI, „Do akceptacji osób”).
   var GLOS = EN ? {
-    piotr: 'I help boards decide where to start with AI, how much to spend on it and what not to promise yet.',
-    bartek: 'I help leaders decide how their team should start working with AI: who goes first, with which task, and what to say to those who are afraid.',
-    tomasz: 'I help check whether an AI tool will work on your company’s data, what it will cost to run, and what to tell IT.'
+    piotr: 'I help boards decide where to start with AI, how much to spend, and what not to promise yet.',
+    bartek: 'I help leaders get their teams to actually work with AI, from the first task to a team where AI agents do part of the work.',
+    tomasz: 'I help you check whether an AI tool will work on your data, what it will cost to run, and what to tell IT.'
   } : {
     piotr: 'Pomagam zarządom ustalić, od czego zacząć z AI, ile na to wydać i czego jeszcze nie obiecywać.',
-    bartek: 'Pomagam liderom ustalić, jak zespół ma zacząć pracować z AI: kto pierwszy, od jakiego zadania i co powiedzieć tym, którzy się boją.',
+    bartek: 'Pomagam liderom sprawić, żeby zespół naprawdę pracował z AI: od pierwszego zadania po zespół, w którym część pracy robią agenci AI.',
     tomasz: 'Pomagam sprawdzić, czy narzędzie AI zadziała na danych Twojej firmy, ile będzie kosztować jego utrzymanie i co powiedzieć działowi IT.'
   };
   // A proof sentence from dowody, found by its opening words (not by position, so a reordered or shortened list in
@@ -102,24 +104,24 @@
   }
   // Bartek's turnover line in the profile's wording (lead, 24.11), in place of dowody „Odpowiadał za P&L ponad 540 mln euro.”
   var BARTEK_IKEA = L('Jako członek zarządu IKEA Retail Polska odpowiadał za biznes o przychodach ponad 540 mln euro rocznie.',
-    'As a member of the management board of IKEA Retail Polska, he was responsible for a business with revenue of over EUR 540 million a year.');
+    'As a board member at IKEA Retail Polska, responsible for a business with over €540 million in annual revenue.');
   // The module's track record: two sentences on a laptop, the first one on a phone. No „Wcześniej” before Piotr's
   // 13 years: they may overlap with the agency years (lead, 24.11).
   var DOWOD = {
     piotr: [dowod('piotr-bombol', 'Zbudował od zera'), dowod('piotr-bombol', 'Ponad 13 lat')],
-    bartek: [dowod('bartek-lechowski', 'Ponad 18 lat'), BARTEK_IKEA],
+    bartek: [L('Były członek zarządu IKEA Retail Polska. Współprowadził zmianę sposobu pracy 4500 osób.', 'Former board member of IKEA Retail Polska. Co-led a change in how 4,500 people work.'), L('W Constans prowadzi adopcję AI w zespołach klientów i buduje zespoły agentów AI.', 'At Constans, leads AI adoption in client teams and builds teams of AI agents.')],
     tomasz: [dowod('tomasz-kerber', 'Ponad 15 lat'), dowod('tomasz-kerber', 'Pracował przy systemach')]
   };
   // The cards' three proof points, verbatim, strongest first (v5 brief).
   var DOWODY = {
     piotr: [dowod('piotr-bombol', 'Zbudował od zera'), dowod('piotr-bombol', 'Współtworzył produkt AI'), dowod('piotr-bombol', 'Ponad 13 lat')],
-    bartek: [dowod('bartek-lechowski', 'Ponad 18 lat'), BARTEK_IKEA, dowod('bartek-lechowski', 'W PLAY')],
+    bartek: [L('Były członek zarządu IKEA Retail Polska. Współprowadził zmianę sposobu pracy 4500 osób: rekordowa satysfakcja klientów, wzrost sprzedaży z 7% do 16%.', 'Former board member of IKEA Retail Polska. Co-led a change in how 4,500 people work: record customer satisfaction, sales growth up from 7% to 16%.'), L('W Constans prowadzi adopcję AI w zespołach klientów i buduje zespoły agentów AI.', 'At Constans, leads AI adoption in client teams and builds teams of AI agents.'), L('Pierwszy w Polsce Chief Experience Officer, w Empiku. W PLAY NPS wzrósł o 183%.', 'Poland’s first Chief Experience Officer, at Empik. At PLAY, NPS rose 183%.')],
     tomasz: [dowod('tomasz-kerber', 'Ponad 15 lat'), dowod('tomasz-kerber', 'Pracował przy systemach'), dowod('tomasz-kerber', 'Prowadzi software house')]
   };
   // One price for every hour, from dane.js (en/dane.js on English pages); „800 zł”, „EUR 200”.
   var CENA = (A.konfig && A.konfig.cena_netto) || (EN ? 200 : 800);
   function kwota(n) {
-    return EN ? 'EUR' + NBSP + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+    return EN ? '€' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
       : String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, NBSP) + NBSP + 'zł';
   }
 
@@ -163,49 +165,49 @@
      in dane.js (shortened, weekdays only). The first screen shows the first three parts. */
   var NOTATKI_EN = {
     pilotaz: {
-      zdanie: 'On Thursday the board asks whether we go ahead with the pilot. I don’t want to walk in with {‘it depends’}.',
+      zdanie: 'On Thursday the board decides whether the pilot goes ahead. I don’t want to walk in saying {‘it depends’}.',
       punkty: [
-        ['What I say', 'We go further: one team, eight weeks. Budget for this stage only.'],
-        ['What I don’t claim', 'That the assistant will cut handling time across the whole company.'],
-        ['What I do by Wednesday', 'Three measures of success and one page for the board.'],
-        ['For IT', 'Please send a sample of tickets without personal data, by Monday.'],
-        ['If you go further', 'After the board decides, a call about the vendor’s offer. That is a separate booking.']
+        ['My position', 'We continue: one team, eight weeks, budget for this stage only.'],
+        ['What I’m not claiming', 'That the assistant will cut handling time across the company.'],
+        ['By Wednesday', 'Three success measures and a one-page summary for the board.'],
+        ['For IT', 'A sample of tickets with personal data removed, by Monday.'],
+        ['Next, if needed', 'Once the board decides, a call about the vendor’s offer. That’s a separate booking.']
       ]
     },
     licencje: {
-      zdanie: '150 people in sales have Copilot; maybe twenty use it. In January my boss will ask {whether we keep paying}.',
+      zdanie: '150 people in sales have Copilot. Maybe twenty use it. In January my boss will ask {whether we keep paying}.',
       punkty: [
-        ['What I say', 'For six weeks we look at what is holding people back.'],
-        ['What I don’t claim', 'That the whole sales team will use Copilot in January.'],
-        ['What I do on Monday', 'Two salespeople show the team how they work with Copilot.'],
-        ['For IT', 'Please send the license usage report for the last 90 days, by Friday.'],
-        ['If you go further', 'Before the renewal, a call about the results and how many licenses to renew.']
+        ['My position', 'For six weeks, we find out what’s holding people back.'],
+        ['What I’m not claiming', 'That the whole sales team will be using Copilot by January.'],
+        ['On Monday', 'Two salespeople show the team how they use Copilot.'],
+        ['For IT', 'The license usage report for the last 90 days, by Friday.'],
+        ['Next, if needed', 'Before renewal, a call about the results and how many licenses to keep.']
       ]
     },
     oferta: {
-      zdanie: 'The vendor wants a two-year signature. I don’t know how to check whether it will work {on our contracts}.',
+      zdanie: 'The vendor wants a two-year contract. I don’t know how to check whether it works {on our contracts}.',
       punkty: [
-        ['What I say', 'We buy contract analysis only, for three months.'],
-        ['What I don’t claim', 'That the demo result will repeat here.'],
-        ['What I do tomorrow', 'I send the vendor three questions. We sign after the answers.'],
-        ['For IT', 'Check where the vendor keeps the data and whether they will sign a data processing agreement.'],
-        ['If you go further', 'After the trial, a call about the results and the contract terms. That is a separate booking.']
+        ['My position', 'We buy contract analysis only, for three months.'],
+        ['What I’m not claiming', 'That the demo results will hold up here.'],
+        ['Tomorrow', 'I send the vendor three questions. We sign only after the answers.'],
+        ['For IT', 'Where the vendor stores our data, and whether they’ll sign a data processing agreement.'],
+        ['Next, if needed', 'After the trial, a call about results and contract terms. That’s a separate booking.']
       ]
     },
     budzet: {
-      zdanie: 'In three weeks I put an AI figure into the budget. Fifty thousand or {half a million}?',
+      zdanie: 'In three weeks I have to put an AI figure in the budget. Fifty thousand or {half a million}?',
       punkty: [
-        ['What I say', 'A starting amount; more only after the first measurement.'],
-        ['What I don’t claim', 'That we know today what AI will cost us in a year.'],
-        ['What I do by Friday', 'I split the amount into licenses, projects and people’s time.']
+        ['My position', 'A starting figure. More only after the first measurement.'],
+        ['What I’m not claiming', 'That we know today what AI will cost us in a year.'],
+        ['By Friday', 'I split the figure across licenses, projects and people’s time.']
       ]
     },
     'wlasna-praca': {
-      zdanie: 'My team already works with AI, and I don’t really. I want AI to make me {a to-do list} from my email and calendar every morning.',
+      zdanie: 'My team already works with AI; I barely do. I want AI to give me {a to-do list} from my inbox and calendar every morning.',
       punkty: [
-        ['What I say', 'I start with one task: the morning to-do list.'],
-        ['What I don’t claim', 'That AI answers my email for me. The decisions are mine.'],
-        ['What I do tomorrow morning', 'I make the list following the steps from the call, one by one.']
+        ['My position', 'I start with one task: the morning to-do list.'],
+        ['What I’m not claiming', 'That AI will answer my email for me. The decisions stay mine.'],
+        ['Tomorrow morning', 'I make the list myself, following the steps from the call.']
       ]
     }
   };
@@ -271,10 +273,10 @@
     var e = OSOBY[SPRAWY[id].kto[0].ekspert];
     var punkty = n.punkty;
     return '<div class="arkusz-tresc">' +
-      '<div class="arkusz-glowka"><span>' + L('AI Clinic Hours · notatka po rozmowie', 'AI Clinic Hours · note after the call') + '</span><span>' + h(EN ? 'Call with ' + pelne(e) : 'Rozmowa z ' + e.narzednik) + '</span></div>' +
-      '<p class="arkusz-et">' + L('Twoje zdanie', 'Your sentence') + '</p><p class="zdanie">' + zdanieHTML(n.zdanie) + '</p>' +
+      '<div class="arkusz-glowka"><span>' + L('AI Clinic Hours · notatka po rozmowie', 'AI Clinic Hours · Note from the call') + '</span><span>' + h(EN ? 'Call with ' + pelne(e) : 'Rozmowa z ' + e.narzednik) + '</span></div>' +
+      '<p class="arkusz-et">' + L('Twoje zdanie', 'Your brief') + '</p><p class="zdanie">' + zdanieHTML(n.zdanie) + '</p>' +
       '<dl class="punkty">' + punkty.map(function (p) { return '<div><dt>' + h(p[0]) + '</dt><dd>' + h(p[1]) + '</dd></div>'; }).join('') + '</dl>' +
-      '<div class="arkusz-stopka"><span>' + L('Tylko dla Ciebie', 'Only for you') + '</span><span class="parafa"><span>' + L('ekspert', 'expert') + '</span><span class="sr">' + esc(pelne(e)) + '</span>' +
+      '<div class="arkusz-stopka"><span>' + L('Tylko dla Ciebie', 'For you only') + '</span><span class="parafa"><span>' + L('ekspert', 'expert') + '</span><span class="sr">' + esc(pelne(e)) + '</span>' +
       '<span class="parafa-litery" aria-hidden="true">' + esc(podpis(e)) + '</span></span></div></div>';
   }
 
@@ -436,21 +438,28 @@
   /* ---------------------------------------------------------- 2. questions in three levels */
   /* One short question per matter, in the leader's own words (runda-6/pytania; „wlasna-praca” replaced in v3). */
   var PYTANIA_EN = {
-    'pilotaz': 'Does this pilot really work, or does it just look good on a slide?',
-    'budzet': 'How much for AI next year: fifty thousand or half a million?',
-    'licencje': 'Keep paying for licenses that almost nobody uses?',
-    'oferta': 'How do I check whether the vendor’s demo will work on our contracts?',
-    'zespol-sie-boi': 'What do I tell my team when they ask whether AI will replace anyone?',
-    'it-blokuje': 'Keep blocking ChatGPT when people use it on their private phones anyway?',
-    'wlasna-praca': 'My team already uses AI and I don’t. Where do I start?',
-    'zostajemy-w-tyle': 'Are we really falling behind, or do our competitors just talk about it better?',
-    'koszty-bez-efektow': 'What do I show the board instead of the number of people who logged in?',
-    'raport-z-plikow': 'Every week I put together the same report from several files. Can AI do it for me?',
-    'reczna-robota': 'Reconciling statements by hand in Excel: a job for a chatbot, a formula or IT?',
-    'drugie-podejscie': 'How do we try AI a second time when people roll their eyes after the first?',
-    'rachunek-za-ai': 'Why is the AI invoice fifteen thousand when we planned eight?',
-    'za-wczesnie': 'Add AI now, or only after the new CRM is in?',
-    'kupic-czy-zbudowac': 'Buy a ready-made tool or build our own, when both sides sound convincing?'
+    'pilotaz': 'Is this pilot actually working, or does it just look good on a slide?',
+    'budzet': 'What do we budget for AI next year: fifty thousand or half a million?',
+    'licencje': 'Do we keep paying for licenses almost nobody uses?',
+    'oferta': 'The vendor’s demo looks great. Will it work on our contracts?',
+    'zespol-sie-boi': 'My team asks if AI will replace them. What do I say?',
+    'it-blokuje': 'We block ChatGPT, and people use it on their phones anyway. Now what?',
+    'wlasna-praca': 'My team already uses AI. I don’t. Where do I start?',
+    'zostajemy-w-tyle': 'Are we really falling behind, or are competitors just better at talking about it?',
+    'koszty-bez-efektow': 'What do I show the board instead of login counts?',
+    'raport-z-plikow': 'Every week I build the same report from several files. Can AI do it for me?',
+    'reczna-robota': 'We reconcile bank statements by hand in Excel. Chatbot, formula or IT project?',
+    'drugie-podejscie': 'Our first try at AI flopped. How do we try again when people roll their eyes?',
+    'rachunek-za-ai': 'We budgeted eight thousand for AI. Why is the bill fifteen?',
+    'za-wczesnie': 'Add AI now, or wait until the new CRM is live?',
+    'kupic-czy-zbudowac': 'Buy a ready-made tool or build our own? Both pitches sound convincing.',
+    'obsluga-klienta': 'AI in customer service: how do I keep both customers and consultants on board?',
+    'agenci-ai': 'Which work in my team should AI agents do, and what do the people do then?',
+    'dyrektorzy-mowia-tak': 'My directors say yes to AI at every meeting. Why does nothing change in their teams?',
+    'role-nie-pasuja': 'AI changed the work, but not the roles, targets or hiring. What do I change first?',
+    'trzydziesci-pomyslow': 'The teams sent thirty AI ideas. Which two do we start with?',
+    'poza-biurkiem': 'Most of my people don’t sit at a desk. How does AI reach them?',
+    'wiedza-u-kilku': 'A few people on my team are great with AI and the rest aren’t. How do I get it to spread?'
   };
   var PYTANIA = {
     'pilotaz': 'Czy ten pilotaż naprawdę działa, czy tylko dobrze wygląda na slajdzie?',
@@ -467,14 +476,21 @@
     'drugie-podejscie': 'Jak podejść do AI drugi raz, skoro po pierwszym ludzie przewracają oczami?',
     'rachunek-za-ai': 'Skąd faktura na piętnaście tysięcy za AI, skoro planowaliśmy osiem?',
     'za-wczesnie': 'Dołożyć AI teraz czy dopiero po wdrożeniu nowego CRM?',
-    'kupic-czy-zbudowac': 'Kupić gotowe narzędzie czy zbudować własne, kiedy obie strony brzmią przekonująco?'
+    'kupic-czy-zbudowac': 'Kupić gotowe narzędzie czy zbudować własne, kiedy obie strony brzmią przekonująco?',
+    'obsluga-klienta': 'AI w obsłudze klienta: jak nie stracić ani klientów, ani konsultantów?',
+    'agenci-ai': 'Jaką pracę w moim zespole mają robić agenci AI, a co wtedy robią ludzie?',
+    'dyrektorzy-mowia-tak': 'Dyrektorzy na każdym spotkaniu mówią AI „tak”. Dlaczego w ich zespołach nic się nie zmienia?',
+    'role-nie-pasuja': 'AI zmieniło pracę, ale nie role, cele ani rekrutację. Co zmienić najpierw?',
+    'trzydziesci-pomyslow': 'Zespoły przysłały trzydzieści pomysłów na AI. Od których dwóch zacząć?',
+    'poza-biurkiem': 'Większość moich ludzi nie siedzi przy biurku. Jak AI ma do nich dotrzeć?',
+    'wiedza-u-kilku': 'Kilka osób w zespole świetnie pracuje z AI, a reszta nie. Jak sprawić, żeby to się rozeszło?'
   };
   if (EN) PYTANIA = PYTANIA_EN;
   // Each level starts with the questions that stood on v1's first list, then the rest of its matters.
   var POZIOMY = {
-    ja: ['pilotaz', 'budzet', 'wlasna-praca', 'zostajemy-w-tyle', 'koszty-bez-efektow'],
-    zespol: ['licencje', 'zespol-sie-boi', 'drugie-podejscie'],
-    procesy: ['oferta', 'it-blokuje', 'raport-z-plikow', 'reczna-robota', 'rachunek-za-ai', 'za-wczesnie', 'kupic-czy-zbudowac']
+    ja: ['pilotaz', 'budzet', 'wlasna-praca', 'zostajemy-w-tyle', 'koszty-bez-efektow', 'trzydziesci-pomyslow'],
+    zespol: ['licencje', 'zespol-sie-boi', 'drugie-podejscie', 'agenci-ai', 'dyrektorzy-mowia-tak', 'role-nie-pasuja', 'poza-biurkiem', 'wiedza-u-kilku'],
+    procesy: ['oferta', 'it-blokuje', 'raport-z-plikow', 'reczna-robota', 'rachunek-za-ai', 'za-wczesnie', 'kupic-czy-zbudowac', 'obsluga-klienta']
   };
   var KLUCZE_POZ = ['ja', 'zespol', 'procesy'];
   var GDZIE = {};
@@ -484,7 +500,7 @@
   function ktoHTML(e) {
     if (!e) return '';
     return '<div class="kto"><img class="kto-foto" src="' + foto(KROTKI[e.slug], 'kolo') + '" width="480" height="480" alt="">' +
-      '<div class="kto-t"><p class="kto-et">' + L('Taką sprawę bierze najczęściej', 'Most often helps with this issue') + '</p>' +
+      '<div class="kto-t"><p class="kto-et">' + L('Taką sprawę bierze najczęściej', 'Usually taken by') + '</p>' +
       '<p class="kto-imie">' + esc(pelne(e)) + '</p><p class="kto-obszar">' + h(obszar(e)) + '</p>' +
       '<a class="kto-link" href="#' + e.slug + '">' + h(L('Umów godzinę z ' + e.narzednik_imie, 'Book an hour with ' + e.imie)) + '</a></div></div>';
   }
@@ -496,7 +512,7 @@
       '<button class="pyt" type="button" id="' + bid + '" aria-expanded="false" aria-controls="' + rid + '">' +
       '<span class="pyt-t">' + esc(sklad(PYTANIA[id])) + '</span><span class="pyt-znak" aria-hidden="true"></span></button>' +
       '<div class="odp" id="' + rid + '" role="region" aria-labelledby="' + bid + '"><div class="odp-w"><div class="odp-in">' +
-      '<div class="odp-l"><p class="etyk">' + L('Po godzinie masz:', 'After the hour you have:') + '</p><ul class="masz">' +
+      '<div class="odp-l"><p class="etyk">' + L('Zwykle po godzinie masz:', 'You typically leave with:') + '</p><ul class="masz">' +
       s.wyjdziesz.map(function (w) { return '<li>' + h(w) + '</li>'; }).join('') + '</ul></div>' +
       ktoHTML(e) + '</div></div></div></li>';
   }
@@ -618,27 +634,29 @@
     '<path d="M6.2 8.6v5.9M9.6 14.5V8.6M9.6 11.2c0-1.6.9-2.6 2.4-2.6s2.3 1 2.3 2.6v3.3"/><circle cx="6.2" cy="5.9" r=".55"/></svg>';
   // Photo and name lead to the profile page (the photo link stays out of the tab order: the name and „Zobacz profil”
   // carry it); the LinkedIn icon opens the real profile in a new tab.
+  // The three matters shown on a card, when an expert has chosen them (else: the first three in level order).
+  var NAJCZESCIEJ = { 'bartek-lechowski': ['licencje', 'obsluga-klienta', 'agenci-ai'] };
   function kartaHTML(k) {
     var e = osoba(k);
     var url = profil(e);
     // the matters this expert takes first, in the order of the question levels
-    var jego = KLUCZE_POZ.reduce(function (a, p) { return a.concat(POZIOMY[p]); }, []).filter(function (id) { return SPRAWY[id].kto[0].ekspert === e.slug; });
+    var jego = NAJCZESCIEJ[e.slug] || KLUCZE_POZ.reduce(function (a, p) { return a.concat(POZIOMY[p]); }, []).filter(function (id) { return SPRAWY[id].kto[0].ekspert === e.slug; });
     return '<li class="karta" id="' + e.slug + '">' +
       '<a class="karta-foto-a" href="' + url + '" tabindex="-1" aria-hidden="true"><img class="karta-foto" src="' + foto(k, 'karta') + '" width="720" height="900" alt="' + esc(pelne(e)) + '"></a>' +
       '<div class="karta-kto"><h3 class="karta-imie"><a href="' + url + '">' + esc(pelne(e)) + '</a></h3>' +
       (e.linkedin ? '<a class="karta-in" href="' + esc(e.linkedin) + '" target="_blank" rel="noopener" aria-label="' + esc(pelne(e)) + L(' w serwisie LinkedIn">', ' on LinkedIn">') + LINKEDIN + '</a>' : '') +
       '<p class="karta-obszar">' + h(obszar(e)) + '</p></div>' +
-      '<p class="karta-glos">„' + esc(bezWdowy(sieroty(GLOS[k]))) + '”</p>' +
+      '<p class="karta-glos">' + L('„', '“') + esc(bezWdowy(sieroty(GLOS[k]))) + '”</p>' +
       '<ul class="karta-dowody">' + DOWODY[k].filter(Boolean).map(function (t) { return '<li>' + esc(bezWdowy(sieroty(t))) + '</li>'; }).join('') + '</ul>' +
-      '<p class="karta-profil"><a href="' + url + '">' + L('Zobacz profil', 'See profile') + '<span class="sr">: ' + esc(pelne(e)) + '</span></a></p>' +
-      '<p class="karta-sprawy"><span class="karta-et">' + L('Najczęściej bierze', 'Most often helps with') + '</span>' +
+      '<p class="karta-profil"><a href="' + url + '">' + L('Zobacz profil', 'Full profile') + '<span class="sr">: ' + esc(pelne(e)) + '</span></a></p>' +
+      '<p class="karta-sprawy"><span class="karta-et">' + L('Najczęściej bierze', 'Typical questions') + '</span>' +
       jego.slice(0, 3).map(function (id) { return '<span class="nb">' + h(SPRAWY[id].etykieta) + '</span>'; }).join('<span class="sep" aria-hidden="true">' + NBSP + '· </span>') + '</p>' +
       '<div class="karta-dol">' + (najblizszy(k) ? '<p class="karta-termin"><span class="karta-et">' + L('Najbliższy termin:', 'Next free hour:') + '</span> ' + h(kiedy(najblizszy(k))) + '</p>' : '') +
       '<a class="przycisk karta-przycisk" href="' + esc(rezerwacja(e)) + '">' + L('Umów godzinę · ', 'Book an hour · ') + kwota(CENA) + L(' netto', NBSP + '+ VAT') + '</a></div></li>';
   }
   // The last card: more experts are coming (no name, no photo).
   var WKROTCE = '<li class="karta karta-wkrotce"><div class="karta-wkrotce-ramka" aria-hidden="true"><svg viewBox="0 0 88 110" focusable="false" class="kol-postac"><use href="#ty-1" x="14" y="50" width="60" height="60" transform="translate(88 0) scale(-1 1)"/></svg></div>' +
-    '<p class="karta-wkrotce-t">' + L('Wkrótce kolejni eksperci', 'More experts coming soon') + '</p></li>';
+    '<p class="karta-wkrotce-t">' + L('Wkrótce kolejni eksperci', 'More experts soon') + '</p></li>';
   var karty = $('#karty');
   if (karty) karty.innerHTML = KOLEJ.map(kartaHTML).join('') + WKROTCE;
 

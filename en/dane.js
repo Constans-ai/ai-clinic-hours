@@ -11,7 +11,7 @@ window.AICH = {
    "seo": "AI strategy for the board"
   },
   "adopcja": {
-   "etykieta": "Team and change",
+   "etykieta": "People and AI adoption",
    "seo": "AI adoption in teams"
   },
   "technologia": {
@@ -34,7 +34,7 @@ window.AICH = {
    "zdjecie": "img/piotr.jpg",
    "zdjecie_alt": "Piotr Bombol",
    "linkedin": "https://www.linkedin.com/in/piotrbombol/",
-   "jednym_zdaniem": "Helps boards decide where to start with AI, how much to spend on it and what not to promise yet.",
+   "jednym_zdaniem": "Helps boards decide where to start with AI, how much to spend, and what not to promise yet.",
    "jezyki": [
     "Polish",
     "English"
@@ -54,13 +54,13 @@ window.AICH = {
    ],
    "dowody": [
     {
-     "tekst": "More than 13 years in professional services, including at Deloitte and DDB."
+     "tekst": "13+ years in professional services, including Deloitte and DDB."
     },
     {
-     "tekst": "Built his own agency from scratch to 35 people and sold it."
+     "tekst": "Built an agency from scratch to 35 people, then sold it."
     },
     {
-     "tekst": "Co-created an AI product that was used by more than 50,000 people in more than 80 countries."
+     "tekst": "Co-created an AI product used by 50,000+ people in 80+ countries."
     }
    ],
    "liczby": [
@@ -74,7 +74,7 @@ window.AICH = {
     }
    ],
    "nie_dla": {
-    "tekst": "Don’t come to Piotr if you need a technical assessment of a system or a vendor proposal, or a plan for talking to a team that doesn’t want to work with AI.",
+    "tekst": "Piotr isn’t the right person for a technical review of a system or vendor proposal, or for planning a talk with a team that doesn’t want to work with AI.",
     "zamiast": [
      "tomasz-kerber",
      "bartek-lechowski"
@@ -90,13 +90,13 @@ window.AICH = {
    "rezerwacja": "",
    "narzednik_imie": "Bartek",
    "dopelniacz_imie": "Bartek",
-   "rola": "Constans partner",
+   "rola": "Co-founder of Constans",
    "obszar": "adopcja",
    "kolejnosc": 2,
    "zdjecie": "img/bartek.jpg",
    "zdjecie_alt": "Bartek Lechowski",
    "linkedin": "https://www.linkedin.com/in/bartoszlechowski/",
-   "jednym_zdaniem": "Helps leaders decide how their team should start working with AI: who goes first, with which task, and what to say to those who are afraid.",
+   "jednym_zdaniem": "Helps leaders get their teams to actually work with AI, from the first task to a team where AI agents do part of the work.",
    "jezyki": [
     "Polish",
     "English"
@@ -104,44 +104,61 @@ window.AICH = {
    "branze": [
     "retail",
     "FMCG",
-    "telecommunications"
+    "telecommunications",
+    "finance",
+    "media",
+    "pharma distribution"
    ],
    "wie_o": [
     "AI adoption",
+    "AI agents in teams",
+    "AI in customer service",
     "organizational change",
     "customer experience",
     "leading change"
    ],
    "dowody": [
     {
-     "tekst": "At Constans, he is responsible for rolling out AI in client teams: getting people to use the tools the company already has."
+     "tekst": "At Constans he leads AI adoption in client teams, including a program with AI office hours in five departments of a major financial company."
     },
     {
-     "tekst": "More than 18 years in top management roles at IKEA, Danone, Mars, PLAY and Empik."
+     "tekst": "Runs a three-month AI leadership program for customer support team leaders: four leader behaviors practiced on their own work, then eight weeks inside their teams."
     },
     {
-     "tekst": "Was responsible for a P&L of more than EUR 540 million."
+     "tekst": "He builds teams of AI agents for companies, role by role."
     },
     {
-     "tekst": "At PLAY, NPS rose by 183%."
+     "tekst": "More than 18 years in top management roles at IKEA, Danone, Mars, Nutricia, PLAY and Empik. 9 industries, 55 countries."
+    },
+    {
+     "tekst": "As a board member of IKEA Retail Polska, he was responsible for a business with annual revenue of more than €540 million and a team of 750 people."
+    },
+    {
+     "tekst": "The transformation he co-led at IKEA changed how 4,500 people work: a new role for salespeople and hiring for attitude, not only skills. Customer satisfaction rose from 58 to 67, the best result in IKEA’s research history, and sales growth rose from 7% to 16% a year."
+    },
+    {
+     "tekst": "Customer service and call centers were part of his remit at Nutricia, IKEA and Empik. At PLAY he led the customer experience transformation: NPS rose by 183% in nine months."
+    },
+    {
+     "tekst": "Named in the Global CX Top 50 and a judge at the International Customer Experience Awards 2026. Co-author of the first Polish textbook on customer experience, out with PWN in 2027, and author of the forthcoming book “Building AI-Confident Teams”."
     }
    ],
    "liczby": [
     {
-     "wartosc": "18+ years",
-     "opis": "in top management roles: IKEA, Danone, Mars, PLAY, Empik"
+     "wartosc": "4,500",
+     "opis": "people at IKEA who changed how they work"
     },
     {
-     "wartosc": "EUR 540M",
-     "opis": "P&L he was responsible for"
+     "wartosc": "+16%",
+     "opis": "IKEA sales growth year on year, up from 7%"
     },
     {
-     "wartosc": "+183%",
-     "opis": "NPS at PLAY"
+     "wartosc": "5 departments",
+     "opis": "of a financial company in one AI adoption program"
     }
    ],
    "nie_dla": {
-    "tekst": "Don’t come to Bartek if you need a technical assessment of a vendor proposal, or a position for the board on the AI budget and plan.",
+    "tekst": "Bartek isn’t the right person for a technical review of a vendor proposal, a check whether AI agents will run on your systems, or a board position on the AI budget and plan.",
     "zamiast": [
      "tomasz-kerber",
      "piotr-bombol"
@@ -163,7 +180,7 @@ window.AICH = {
    "zdjecie": "img/tomasz.jpg",
    "zdjecie_alt": "Tomasz Kerber",
    "linkedin": "https://www.linkedin.com/in/tomasz-kerber/",
-   "jednym_zdaniem": "Helps you check whether an AI tool will work on your company’s data, what it will cost to keep running and what to tell IT.",
+   "jednym_zdaniem": "Helps you check whether an AI tool will work on your data, what it will cost to run, and what to tell IT.",
    "jezyki": [
     "Polish",
     "English"
@@ -181,13 +198,13 @@ window.AICH = {
    ],
    "dowody": [
     {
-     "tekst": "At Constans, he is responsible for building AI solutions on clients’ data and in their systems."
+     "tekst": "At Constans, responsible for building AI solutions on clients’ own data and systems."
     },
     {
-     "tekst": "More than 15 years in IT for banking and payments, on systems for Mastercard, Commerzbank and Nexi."
+     "tekst": "15+ years in banking and payments IT, on systems for Mastercard, Commerzbank and Nexi."
     },
     {
-     "tekst": "Worked on payment systems that processed billions of transactions."
+     "tekst": "Has worked on payment systems handling billions of transactions."
     },
     {
      "tekst": "Runs a software house, works as an IT architect and still writes code."
@@ -200,11 +217,11 @@ window.AICH = {
     },
     {
      "wartosc": "Billions",
-     "opis": "of transactions in systems he worked on"
+     "opis": "of transactions through systems he worked on"
     }
    ],
    "nie_dla": {
-    "tekst": "Don’t come to Tomasz if your issue is about people who don’t want to use AI, or if you need a position for the board on the company-wide AI plan.",
+    "tekst": "Tomasz isn’t the right person if the problem is people who don’t want to use AI, or if you need a board position on the company-wide AI plan.",
     "zamiast": [
      "bartek-lechowski",
      "piotr-bombol"
@@ -216,25 +233,25 @@ window.AICH = {
  "sytuacje": [
   {
    "id": "pilotaz",
-   "etykieta": "Pilot before the board",
-   "cytat": "We’re testing an AI assistant in customer service. Half the agents like it, half have switched it off. On Thursday the board asks whether we continue, and I don’t want to walk in with ‘it depends’.",
+   "etykieta": "The pilot goes to the board",
+   "cytat": "We’re testing an AI assistant in customer service. Half the agents like it, half have switched it off. On Thursday the board decides whether we continue, and I don’t want to walk in saying ‘it depends’.",
    "obszar": "strategia",
    "wyjdziesz": [
-    "Your answer for Thursday: whether the pilot continues, at what scope and on what budget.",
-    "Two questions for the agents who switched the assistant off, to ask before the board meeting.",
-    "Three success measures for the next stage and the date when you will check them."
+    "Your answer for Thursday: does the pilot continue, at what scope, on what budget.",
+    "Two questions to put to the agents who switched the assistant off, before the board meets.",
+    "Three success measures for the next stage, and the date you’ll check them."
    ],
    "notatka": [
     {
-     "naglowek": "What I say",
+     "naglowek": "My position",
      "tresc": "The pilot continues, but at a narrower scope: one team, one ticket category, eight weeks. I’m asking for a budget for this stage only."
     },
     {
-     "naglowek": "What I don’t claim",
-     "tresc": "That the assistant will cut handling time across the whole company. One pilot doesn’t show that."
+     "naglowek": "What I’m not claiming",
+     "tresc": "That the assistant will cut handling time across the company. One pilot doesn’t show that."
     },
     {
-     "naglowek": "What I do and by when",
+     "naglowek": "What I do, and by when",
      "tresc": "By Tuesday: three success measures agreed with the head of customer service, and a conversation with two agents who switched the assistant off. By Wednesday evening: one page for the board."
     },
     {
@@ -242,14 +259,14 @@ window.AICH = {
      "tresc": "We need a sample of tickets with no personal data. We ask for approval to export it by November 10."
     },
     {
-     "naglowek": "If you go further",
+     "naglowek": "Next, if needed",
      "tresc": "After the board decides: a call about the vendor’s proposal. That’s a separate booking."
     }
    ],
    "kto": [
     {
      "ekspert": "piotr-bombol",
-     "dlaczego": "Assesses AI pilots before the board decides whether to go further, and at what scope."
+     "dlaczego": "Reviews AI pilots before boards decide whether to scale them, and how far."
     },
     {
      "ekspert": "tomasz-kerber",
@@ -263,21 +280,21 @@ window.AICH = {
    "cytat": "We bought Copilot for 150 people in sales. Six months on, maybe twenty use it regularly. The licenses renew in January, and my boss is already asking whether we keep paying.",
    "obszar": "adopcja",
    "wyjdziesz": [
-    "An answer for your boss: what you will check before January and how many licenses may stay.",
-    "Three possible reasons the salespeople aren’t using it, to check this week.",
-    "One change in how sales works day to day, and the person who keeps it on track."
+    "An answer for your boss: what you’ll check before January, and how many licenses can stay.",
+    "Three likely reasons the sales team isn’t using it, to check this week.",
+    "One change to how sales works day to day, and who owns it."
    ],
    "notatka": [
     {
-     "naglowek": "What I say",
+     "naglowek": "My position",
      "tresc": "We change nothing before the January renewal. For six weeks we check what is holding people back: habit, lack of time or the tool itself."
     },
     {
-     "naglowek": "What I don’t claim",
+     "naglowek": "What I’m not claiming",
      "tresc": "That the whole sales team will be using Copilot in January. I promise an answer on what is holding people back and how many licenses we really need."
     },
     {
-     "naglowek": "What I do and by when",
+     "naglowek": "What I do, and by when",
      "tresc": "On Monday, at the team briefing, two salespeople show how they prepare a proposal with Copilot. From Friday, we do the weekly report with AI."
     },
     {
@@ -285,14 +302,14 @@ window.AICH = {
      "tresc": "Please send us the license usage report for the last 90 days by Friday. Without it we don’t know who to start with."
     },
     {
-     "naglowek": "If you go further",
+     "naglowek": "Next, if needed",
      "tresc": "Before the renewal: another call about the results and how many licenses to renew."
     }
    ],
    "kto": [
     {
      "ekspert": "bartek-lechowski",
-     "dlaczego": "At Constans, he is responsible for getting client teams to start working with AI. Before that, he led teams at IKEA, Danone, Mars, PLAY and Empik for more than 18 years."
+     "dlaczego": "At IKEA he co-led a change in how 4,500 people work, including a new role for salespeople. Sales growth rose from 7% to 16% a year. At Constans he leads AI adoption in client teams, including five departments of a major financial company."
     },
     {
      "ekspert": "piotr-bombol",
@@ -306,21 +323,21 @@ window.AICH = {
    "cytat": "A vendor showed us a demo: the AI reads a contract and flags the risky clauses in a minute. They want us to sign for two years, and I don’t know how to check whether it will work on our contracts.",
    "obszar": "technologia",
    "wyjdziesz": [
-    "Three questions for the vendor: about your data, the running cost and a trial on your contracts.",
-    "Your position for the vendor meeting: a short trial, signing or walking away, and why.",
-    "Questions for IT about where the vendor will keep your documents."
+    "Three questions for the vendor: on your data, on running costs, and on a trial with your own contracts.",
+    "Your position for the next vendor meeting: short trial, sign or walk away, and why.",
+    "Questions for IT about where the vendor will store your documents."
    ],
    "notatka": [
     {
-     "naglowek": "What I say",
+     "naglowek": "My position",
      "tresc": "We buy contract analysis only, for three months, with the right to exit. We don’t sign for two years."
     },
     {
-     "naglowek": "What I don’t claim",
+     "naglowek": "What I’m not claiming",
      "tresc": "That the demo result will repeat on our contracts. The vendor hasn’t shown that yet."
     },
     {
-     "naglowek": "What I do and by when",
+     "naglowek": "What I do, and by when",
      "tresc": "Tomorrow I send the vendor three questions. No signature until we have the answers. By the end of the month: a trial on 200 of our contracts."
     },
     {
@@ -328,7 +345,7 @@ window.AICH = {
      "tresc": "Please check where the vendor keeps the data and whether they will sign a data processing agreement. I need the answer before the trial."
     },
     {
-     "naglowek": "If you go further",
+     "naglowek": "Next, if needed",
      "tresc": "After the trial: a call about the results and the contract terms. That’s a separate booking."
     }
    ],
@@ -346,17 +363,17 @@ window.AICH = {
   {
    "id": "zostajemy-w-tyle",
    "etykieta": "Are we falling behind?",
-   "cytat": "Our competitors boast on LinkedIn that they have AI across the whole company. Here, a few people use ChatGPT on their own and that’s it. I don’t know if we’re really falling behind or if they’re just better at talking about it.",
+   "cytat": "Our competitors boast on LinkedIn that they have AI across the whole company. Here, a few people use ChatGPT on their own, and that’s it. I don’t know if we’re really falling behind or if they’re just better at talking about it.",
    "obszar": "strategia",
    "wyjdziesz": [
-    "A straight assessment of where you stand compared with companies of similar size.",
-    "Three questions for your team that tell you who already uses AI, and for what.",
+    "A straight read on where you stand against similar companies the expert has seen from the inside.",
+    "Three questions for your team that reveal who already uses AI, and for what.",
     "A first step for this month, and one thing you can safely skip."
    ],
    "kto": [
     {
      "ekspert": "piotr-bombol",
-     "dlaczego": "Builds AI plans with boards, so he sees what it looks like inside companies, not on conference slides."
+     "dlaczego": "Builds AI plans with boards, so he sees what AI looks like inside companies, not on conference slides."
     },
     {
      "ekspert": "bartek-lechowski",
@@ -370,9 +387,9 @@ window.AICH = {
    "cytat": "By December 10 I have to put a figure for AI into next year’s budget. Should it be PLN 50,000 or half a million? Either way, the board will ask what exactly the money is for.",
    "obszar": "strategia",
    "wyjdziesz": [
-    "A starting amount, and the condition under which you spend more.",
-    "A split of the amount into licenses, projects and people’s time, with a reason for each item.",
-    "A first step for January, and the point at which you stop spending if it isn’t working."
+    "A starting figure, and the condition for spending more.",
+    "That figure split across licenses, projects and people’s time, with a reason for each line.",
+    "A first step for January, and the point where you stop spending if it isn’t working."
    ],
    "kto": [
     {
@@ -388,17 +405,17 @@ window.AICH = {
   {
    "id": "koszty-bez-efektow",
    "etykieta": "Return on AI?",
-   "cytat": "I’m responsible for the company’s finances, and I only see AI as a cost. We’ve been paying for licenses and projects for two years. The teams report how many people log in, and the board asks me what we’re getting out of it.",
+   "cytat": "I run finance, and all I see of AI is the cost. We’ve been paying for licenses and projects for two years. The teams report how many people log in, and the board asks me what we’re getting out of it.",
    "obszar": "strategia",
    "wyjdziesz": [
-    "Two impact measures to replace the number of logged-in users in your board report.",
-    "An answer for the board: where AI already pays off, where you don’t know yet, and by when you will check.",
-    "A list of AI spending: what stays and what you pause until the first measurement."
+    "Two measures of real impact to replace login counts in your board report.",
+    "An answer for the board: where AI already pays off, where you don’t know yet, and when you’ll find out.",
+    "Your AI spending sorted: what stays, and what pauses until you’ve measured it."
    ],
    "kto": [
     {
      "ekspert": "piotr-bombol",
-     "dlaczego": "At Constans, he is responsible for strategy and diagnostics: he checks where AI delivers results for the company and where it is only a cost."
+     "dlaczego": "Leads strategy and diagnostics at Constans: working out where AI pays off and where it’s just a cost."
     },
     {
      "ekspert": "bartek-lechowski",
@@ -413,8 +430,8 @@ window.AICH = {
    "obszar": "technologia",
    "wyjdziesz": [
     "A prototype in your own ChatGPT or Copilot, built on your files during the call.",
-    "The rules you now keep in your head, written down so the tool can use them.",
-    "Next steps, and the expert’s comments on your next version within 14 days."
+    "The rules that now live in your head, written down so the tool can follow them.",
+    "Next steps, plus the expert’s feedback on your next version within 14 days."
    ],
    "kto": [
     {
@@ -429,8 +446,8 @@ window.AICH = {
    "cytat": "Every month my team spends two days reconciling bank statements with the books. All by hand, in Excel. I hear AI can do it. But is this a job for a chatbot, a formula or IT?",
    "obszar": "technologia",
    "wyjdziesz": [
-    "An answer on what to use: a formula, a spreadsheet script or a separate tool, and why.",
-    "A draft solution on a one-month sample, which the team will compare with the manual result.",
+    "A clear call on the right tool: formula, spreadsheet script or separate tool, and why.",
+    "A draft solution on one month of data, for the team to check against the manual result.",
     "A list of what you need from IT: exports, access and approvals."
    ],
    "kto": [
@@ -446,14 +463,14 @@ window.AICH = {
    "cytat": "Hardly anyone on my team likes new tools. When AI comes up, half of them ask whether it will replace them, and the most experienced person says out loud that it’s a waste of time. The rest are watching what that person does.",
    "obszar": "adopcja",
    "wyjdziesz": [
-    "Your first five sentences for the team meeting, including the answer to whether AI will replace anyone.",
-    "A plan for a one-on-one talk with the person who says it’s a waste of time.",
-    "The first task the team will try AI on, and the person who shows it first."
+    "Your opening five sentences for the team meeting, including your answer on whether AI will replace anyone.",
+    "A plan for a one-on-one with the person who calls it a waste of time.",
+    "The first task the team tries AI on, and who demonstrates it first."
    ],
    "kto": [
     {
      "ekspert": "bartek-lechowski",
-     "dlaczego": "At Constans, he leads AI rollouts in client teams. Before that, at IKEA, PLAY and Empik, he took teams through major change."
+     "dlaczego": "At IKEA he co-led a change that reached 4,500 people, many of them long-serving. Today he runs an AI leadership program where team leaders practice the conversation with a person who is afraid."
     },
     {
      "ekspert": "piotr-bombol",
@@ -467,14 +484,14 @@ window.AICH = {
    "cytat": "ChatGPT is blocked at our company, and people use it on their personal phones anyway. We’ve been waiting six weeks for IT to approve any tool at all. Every email we send them comes back with another question.",
    "obszar": "technologia",
    "wyjdziesz": [
-    "One paragraph for IT: which tool, what for, what data, and what you don’t need.",
+    "One paragraph for IT: which tool, for what, with what data, and what you don’t need.",
     "A way to start with tools IT has already approved.",
-    "A rule for now for people who use AI on their personal phones."
+    "An interim rule for people using AI on their personal phones."
    ],
    "kto": [
     {
      "ekspert": "tomasz-kerber",
-     "dlaczego": "Has worked in IT for banking and payments for more than 15 years, on systems for Mastercard, Commerzbank and Nexi."
+     "dlaczego": "15+ years in banking and payments IT, on systems for Mastercard, Commerzbank and Nexi."
     },
     {
      "ekspert": "piotr-bombol",
@@ -484,13 +501,13 @@ window.AICH = {
   },
   {
    "id": "rachunek-za-ai",
-   "etykieta": "The AI bill is growing",
-   "cytat": "We planned on PLN 8,000 a month for AI. An invoice came in for PLN 15,000, and nobody can say who used that much. The vendor is offering an annual contract because ‘it will work out cheaper’.",
+   "etykieta": "The AI bill keeps growing",
+   "cytat": "We budgeted PLN 8,000 a month for AI. Then an invoice for PLN 15,000 arrived, and nobody can say who used it. Now the vendor is pushing an annual contract because ‘it works out cheaper’.",
    "obszar": "technologia",
    "wyjdziesz": [
-    "Three settings that will bring the cost down this month, for example per-person limits and budget alerts.",
-    "A position on the annual contract: sign, negotiate or keep paying for usage.",
-    "Questions for IT about who uses the most expensive models, and for what."
+    "Three settings that cut the bill this month, such as per-person limits and budget alerts.",
+    "Your position on the annual contract: sign, negotiate, or stay on pay-as-you-go.",
+    "Questions for IT on who uses the most expensive models, and for what."
    ],
    "kto": [
     {
@@ -505,18 +522,18 @@ window.AICH = {
   },
   {
    "id": "wlasna-praca",
-   "etykieta": "My day with AI",
-   "cytat": "My team already uses AI, and I don’t really. My day is meetings and email, and I have no time for a course. I’d at least like AI to give me a to-do list from my email and calendar every morning.",
+   "etykieta": "Starting with AI myself",
+   "cytat": "My team already uses AI; I barely do. My day is meetings and email, and I have no time for a course. I’d at least like AI to give me a to-do list from my inbox and calendar every morning.",
    "obszar": "strategia",
    "wyjdziesz": [
     "One task from your day, done together on screen during the call.",
     "Step-by-step instructions so you can do it yourself tomorrow morning.",
-    "One rule: what you don’t paste into the tool, for example client data."
+    "One rule on what never goes into the tool, such as client data."
    ],
    "kto": [
     {
      "ekspert": "piotr-bombol",
-     "dlaczego": "Works one on one with board members, on their real issues and in the tools the company already has."
+     "dlaczego": "Works one-on-one with board members, on real problems, in the tools the company already has."
     },
     {
      "ekspert": "bartek-lechowski",
@@ -526,18 +543,18 @@ window.AICH = {
   },
   {
    "id": "drugie-podejscie",
-   "etykieta": "Second attempt at AI",
-   "cytat": "A year ago we paid for AI to forecast sales. The salespeople didn’t trust its numbers and went back to Excel after six months. Now the board wants a second attempt, and people roll their eyes whenever AI comes up.",
+   "etykieta": "Second try at AI",
+   "cytat": "A year ago we paid for AI to forecast sales. The salespeople didn’t trust its numbers and went back to Excel after six months. Now the board wants another go, and people roll their eyes whenever AI comes up.",
    "obszar": "adopcja",
    "wyjdziesz": [
-    "Three possible reasons it didn’t work the first time, to check in your company.",
-    "What to tell the board about the second attempt, so you don’t promise the same thing as a year ago.",
-    "A small first step, with a date and the signal that tells you it isn’t working."
+    "Three likely reasons it failed the first time, to check in your company.",
+    "What to tell the board about round two, without repeating last year’s promises.",
+    "A small first step, with a date and the early sign that it isn’t working."
    ],
    "kto": [
     {
      "ekspert": "bartek-lechowski",
-     "dlaczego": "Was responsible for a P&L of more than EUR 540 million and led change in large companies."
+     "dlaczego": "He once presented a whole change at once, and it failed: too much at the same time. He knows what a second attempt has to do differently."
     },
     {
      "ekspert": "piotr-bombol",
@@ -548,12 +565,12 @@ window.AICH = {
   {
    "id": "za-wczesnie",
    "etykieta": "Too early for AI?",
-   "cytat": "We’re in the middle of rolling out a new CRM, and we still drive paper documents over to our accounting firm. I want to add AI right away that reads them and sends them on, because everyone says it can be done.",
+   "cytat": "We’re in the middle of rolling out a new CRM, and we still drive paper documents over to our accounting firm. I want AI that reads them and sends them on, right now, because everyone says it can be done.",
    "obszar": "technologia",
    "wyjdziesz": [
-    "A straight answer: AI now or only after the CRM rollout, and why.",
-    "A list of what needs sorting out before AI, in order, with an owner for each item.",
-    "One small AI step that doesn’t have to wait for the rest, or a straight answer that there isn’t one."
+    "A straight answer: AI now or after the CRM, and why.",
+    "What needs fixing before AI, in order, with an owner for each item.",
+    "One small AI step that doesn’t need to wait, or a straight answer that there isn’t one."
    ],
    "kto": [
     {
@@ -573,7 +590,7 @@ window.AICH = {
    "obszar": "technologia",
    "wyjdziesz": [
     "Three questions to ask the vendor and your IT before you decide.",
-    "A one-page comparison of both options: cost after two years, time to launch and who maintains it."
+    "Both options on one page: cost after two years, time to launch, and who maintains it."
    ],
    "kto": [
     {
@@ -583,6 +600,125 @@ window.AICH = {
     {
      "ekspert": "piotr-bombol",
      "kiedy": "when the decision depends on the company-wide AI plan."
+    }
+   ]
+  },
+  {
+   "id": "obsluga-klienta",
+   "etykieta": "AI in customer service",
+   "cytat": "We are bringing an AI assistant into the contact center in March. The board expects shorter calls. The consultants think it is the first step to layoffs, and I don’t know how customers will take it.",
+   "obszar": "adopcja",
+   "wyjdziesz": [
+    "Which customer matters go to AI first, which stay with people, and why.",
+    "The two or three moments where a bot costs you more than it saves.",
+    "What you tell the consultants on day one, and one customer measure you report next to call time."
+   ],
+   "kto": [
+    {
+     "ekspert": "bartek-lechowski",
+     "dlaczego": "Customer service and call centers were part of his remit at Nutricia, IKEA and Empik. At PLAY, NPS rose 183% in nine months. Today he brings AI into customer service teams at Constans and runs an AI leadership program for customer support team leaders."
+    }
+   ]
+  },
+  {
+   "id": "agenci-ai",
+   "etykieta": "AI agents in the team",
+   "cytat": "A vendor says AI agents can take over half of what my back office does. Maybe. But nobody can tell me who does what then, who checks the agents, and what I say to the twelve people in that team.",
+   "obszar": "adopcja",
+   "wyjdziesz": [
+    "A map of your team’s work: what goes to an agent, what stays with people, what changes.",
+    "The first role to redesign, and the person who checks the agents’ work.",
+    "What you tell the people whose work changes, before the rumors start."
+   ],
+   "kto": [
+    {
+     "ekspert": "bartek-lechowski",
+     "dlaczego": "At Constans he builds teams of AI agents for companies, role by role: which tasks go to agents, who checks them and what the people do instead."
+    }
+   ]
+  },
+  {
+   "id": "dyrektorzy-mowia-tak",
+   "etykieta": "Directors who say yes",
+   "cytat": "At every management meeting my directors say yes to AI. Three months later their teams work exactly as before. Nobody is against it. Nobody does it.",
+   "obszar": "adopcja",
+   "wyjdziesz": [
+    "Three possible reasons the change stops at the directors, to check this month.",
+    "What you ask each director for instead of a yes: one task, one owner, one date.",
+    "One thing you change in how you lead, because teams watch what you do more than they listen to what you say."
+   ],
+   "kto": [
+    {
+     "ekspert": "bartek-lechowski",
+     "dlaczego": "He sat on the board of IKEA Retail Polska while a change reached 4,500 people. He knows the gap between what directors say at the table and what reaches their teams. Today he runs an AI leadership program where team leaders turn their yes into a weekly habit."
+    }
+   ]
+  },
+  {
+   "id": "role-nie-pasuja",
+   "etykieta": "Roles that no longer fit",
+   "cytat": "Half of what my analysts did a year ago, AI now does in minutes. Their job descriptions, their targets and the way we hire haven’t changed. I no longer know what to expect from them.",
+   "obszar": "adopcja",
+   "wyjdziesz": [
+    "What you change first: the role, the targets or hiring, and why in that order.",
+    "A one-paragraph description of the new role, in plain words, to test with the team.",
+    "One target to drop and one to add, with the date you check them."
+   ],
+   "kto": [
+    {
+     "ekspert": "bartek-lechowski",
+     "dlaczego": "At IKEA he co-led a change in how 4,500 people work. It included a new role for salespeople and hiring for attitude, not only skills."
+    }
+   ]
+  },
+  {
+   "id": "trzydziesci-pomyslow",
+   "etykieta": "Thirty ideas, two slots",
+   "cytat": "After the AI workshop the teams sent us thirty ideas. Each one sounds good. We have money and people for two. Whatever I pick, someone will feel ignored.",
+   "obszar": "adopcja",
+   "wyjdziesz": [
+    "Two ideas to start with, chosen by where people lose the most time and patience.",
+    "What you tell the authors of the other 28, so they keep sending ideas.",
+    "Three questions every new idea has to pass before it reaches your desk."
+   ],
+   "kto": [
+    {
+     "ekspert": "bartek-lechowski",
+     "dlaczego": "He has seen a paper leaflet beat beacon technology, and an invoice project nobody wanted become the showcase of a whole change. He picks where people struggle most, not where the technology is newest."
+    }
+   ]
+  },
+  {
+   "id": "poza-biurkiem",
+   "etykieta": "AI away from the desk",
+   "cytat": "Most of my people work in stores and warehouses, not at desks. All the AI talk is about office work. If AI is only for head office, the gap between us and the floor will grow.",
+   "obszar": "adopcja",
+   "wyjdziesz": [
+    "The first task for people in stores or warehouses where AI saves them time this month.",
+    "How the tool reaches them: their phone, a shared terminal or the shift leader.",
+    "What the shift leader says at the morning briefing, in five sentences."
+   ],
+   "kto": [
+    {
+     "ekspert": "bartek-lechowski",
+     "dlaczego": "The change he co-led at IKEA Retail Polska reached 4,500 people, from the stores to head office. He also led customer experience at Empik and PLAY, both with large store networks."
+    }
+   ]
+  },
+  {
+   "id": "wiedza-u-kilku",
+   "etykieta": "AI know-how stuck with a few",
+   "cytat": "Three people in my team are great with AI. They built their own tools. Nobody else knows what they do, and nobody asks them.",
+   "obszar": "adopcja",
+   "wyjdziesz": [
+    "What you show your team this week from your own work, including what didn’t work.",
+    "A five-minute weekly slot in a meeting you already have.",
+    "The person who gets the teaching role, and what you say when you thank them in front of the team."
+   ],
+   "kto": [
+    {
+     "ekspert": "bartek-lechowski",
+     "dlaczego": "He runs an AI leadership program built around this exact problem. Leaders show their own AI work, make it a weekly habit, and give the people who know a role and time to teach others."
     }
    ]
   }
@@ -617,7 +753,7 @@ window.AICH = {
    "zarezerwuj": "Book an hour"
   },
   "stopka": {
-   "opis": "AI Clinic Hours is run by Constans, a collective of AI practitioners from Warsaw.",
+   "opis": "AI Clinic Hours is run by Constans, a Warsaw-based collective of AI practitioners.",
    "opis_org": "Constans is a collective of AI practitioners from Warsaw. It runs AI Clinic Hours: paid, private one-on-one calls between company leaders and the AI practitioners they choose."
   },
   "home": {
@@ -629,9 +765,9 @@ window.AICH = {
    "cta2": "See a sample note",
    "fakty": [
     "60 minutes online, one on one",
-    "No recording",
+    "Not recorded",
     "Note within an hour",
-    "EUR 200 + VAT, VAT invoice"
+    "€200 + VAT, VAT invoice"
    ],
    "notatka_nad": "This is how a call ends. An example with a made-up issue",
    "notatka_prowadzi": "An issue like this goes to",
@@ -645,7 +781,7 @@ window.AICH = {
     "lista_aria": "Issues leaders bring",
     "filtr_aria": "Show issues by area",
     "filtr_wszystkie": "All",
-    "wyjdziesz": "After the hour you have:",
+    "wyjdziesz": "You typically leave with:",
     "z_kim": "Who",
     "zarezerwuj": "Book an hour with",
     "druga_osoba": "Second expert:",
@@ -711,7 +847,7 @@ window.AICH = {
    "platnosc": [
     "VAT invoice to your company, sent to KSeF (Poland’s national e-invoicing system). You can also buy as a private individual.",
     "Bank transfer within 24 hours of the invoice, and no later than 24 hours before the call. Without payment, we release the slot.",
-    "Free rescheduling or cancellation up to 24 hours before the call."
+    "Reschedule or cancel free of charge up to 24 hours before the call."
    ],
    "w_cenie_tytul": "Included",
    "w_cenie": [
@@ -733,16 +869,16 @@ window.AICH = {
    "tytul": "Your issue **stays between the two of you.**",
    "punkty": [
     {
-     "tytul": "No recording",
-     "tekst": "We don’t record calls. The only exception is an AI notetaker, which records audio: we turn it on only if both sides agree."
+     "tytul": "Not recorded",
+     "tekst": "We don’t record calls. The one exception is an AI notetaker that records audio, and it only joins if you both agree."
     },
     {
-     "tytul": "The note is for you only",
-     "tekst": "Only you get the note. We delete any file you add 7 days after the call."
+     "tytul": "The note is yours alone",
+     "tekst": "Only you receive the note. Any file you share is deleted 7 days after the call."
     },
     {
-     "tytul": "Non-disclosure agreement",
-     "tekst": "If you need an NDA, we will sign it before the call."
+     "tytul": "NDA on request",
+     "tekst": "Need an NDA? We’ll sign it before the call."
     },
     {
      "tytul": "The expert can decline",
@@ -752,7 +888,7 @@ window.AICH = {
   },
   "faq": {
    "nad": "Questions",
-   "tytul": "Questions before you book.",
+   "tytul": "Before you book.",
    "pytania": [
     {
      "pytanie": "How is this different from a consultation with an advisory firm?",
@@ -760,7 +896,7 @@ window.AICH = {
     },
     {
      "pytanie": "Will the expert try to sell me something?",
-     "odpowiedz": "Not during the call. The hour is about your issue. If you need something more, the expert writes it in the “If you go further” section of the note, and the decision stays with you."
+     "odpowiedz": "Not during the call. The hour is about your question. If you need more, the expert notes it under “Next, if needed”, and the decision is yours."
     },
     {
      "pytanie": "Is this training?",
@@ -780,7 +916,7 @@ window.AICH = {
     },
     {
      "pytanie": "Do I need to prepare?",
-     "odpowiedz": "You write one sentence: what you want to be able to say or do after the call, and to whom. You can add a file or a link. The expert prepares the rest."
+     "odpowiedz": "Just one line: what you want to be able to say or do after the call, and to whom. Add a file or link if useful. The expert prepares the rest."
     },
     {
      "pytanie": "Can I book a call for a board member?",
@@ -798,7 +934,7 @@ window.AICH = {
   },
   "notatka": {
    "etykieta": "Note after the call",
-   "zdanie_etykieta": "Your sentence",
+   "zdanie_etykieta": "Your brief",
    "nad": "What you take away",
    "tytul": "A note **you can show the board.**",
    "lead": "The expert writes it on screen in the last 5 minutes of the call, and you agree to every sentence. The note always has five parts:",
@@ -808,17 +944,17 @@ window.AICH = {
     "zdanie": "On Thursday I tell the board whether the AI assistant pilot in customer service continues, and on what budget.",
     "punkty": [
      {
-      "naglowek": "What I say",
+      "naglowek": "My position",
       "tresc": "The pilot continues, but at a narrower scope: one team, one ticket category, eight weeks. I’m asking for a budget for this stage only.",
       "objasnienie": "One or two sentences you will pass on. In your own words."
      },
      {
-      "naglowek": "What I don’t claim",
-      "tresc": "That the assistant will cut handling time across the whole company. One pilot doesn’t show that.",
+      "naglowek": "What I’m not claiming",
+      "tresc": "That the assistant will cut handling time across the company. One pilot doesn’t show that.",
       "objasnienie": "The line you hold so you don’t promise too much."
      },
      {
-      "naglowek": "What I do and by when",
+      "naglowek": "What I do, and by when",
       "tresc": "By Tuesday: three success measures agreed with the head of customer service. By Wednesday evening: one page for the board for Thursday.",
       "objasnienie": "Concrete steps with dates. The first within 7 days."
      },
@@ -828,7 +964,7 @@ window.AICH = {
       "objasnienie": "One paragraph you pass on to IT: what you need and what it will unblock."
      },
      {
-      "naglowek": "If you go further",
+      "naglowek": "Next, if needed",
       "tresc": "After the board decides: a call about the vendor’s proposal. That’s a separate booking.",
       "objasnienie": "What a next call could cover, if you need one at all."
      }
@@ -849,7 +985,7 @@ window.AICH = {
    "zarezerwuj": "Book an hour with",
    "zarezerwuj_krotko": "Book",
    "przyjdz": "Come to",
-   "przyjdz_lead": "For each issue, you see what you have after the hour.",
+   "przyjdz_lead": "The quotes are typical situations leaders bring, not words from specific clients. Under each one: what you typically leave with.",
    "liczby": "Experience in numbers",
    "nie_przychodz": "When you’re better off **going to someone else.**",
    "zamiast": "Instead, talk to",

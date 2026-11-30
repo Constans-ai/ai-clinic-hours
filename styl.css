@@ -788,3 +788,6 @@ html:not(.js) .modul-panel:not(:first-child) { display: none; }
    „kolejni” and the „Wkrótce kolejni eksperci” card reuse the same figure, mirrored, smaller, quiet grey and without the copper. */
 .kol-postac { --ty-rim: currentColor; stroke: none !important; opacity: .5; }
 .karta-wkrotce-ramka .kol-postac { width: 72%; }
+
+/* v6: split paragraphs */
+.faq-lista details p:not(:last-child) { padding-bottom: 12px; }
