@@ -783,3 +783,8 @@ html:not(.js) .modul-panel:not(:first-child) { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* v8 (30.11): „Ty” is a traced engraving (symbol #ty-1 in the page): navy line = currentColor, copper rim = --ty-rim.
+   „kolejni” and the „Wkrótce kolejni eksperci” card reuse the same figure, mirrored, smaller, quiet grey and without the copper. */
+.kol-postac { --ty-rim: currentColor; stroke: none !important; opacity: .5; }
+.karta-wkrotce-ramka .kol-postac { width: 72%; }

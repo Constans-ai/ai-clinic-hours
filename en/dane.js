@@ -407,6 +407,23 @@ window.AICH = {
    ]
   },
   {
+   "id": "raport-z-plikow",
+   "etykieta": "A report from several files",
+   "cytat": "Every week I put together the same report from several files before the board meeting. The rules are in my head, so nobody else can do it. And it takes me too much time.",
+   "obszar": "technologia",
+   "wyjdziesz": [
+    "A prototype in your own ChatGPT or Copilot, built on your files during the call.",
+    "The rules you now keep in your head, written down so the tool can use them.",
+    "Next steps, and the expert’s comments on your next version within 14 days."
+   ],
+   "kto": [
+    {
+     "ekspert": "tomasz-kerber",
+     "dlaczego": "He runs a software house and still writes code, so he builds a prototype with you on your files and shows you how to develop it."
+    }
+   ]
+  },
+  {
    "id": "reczna-robota",
    "etykieta": "Manual work in Excel",
    "cytat": "Every month my team spends two days reconciling bank statements with the books. All by hand, in Excel. I hear AI can do it. But is this a job for a chatbot, a formula or IT?",

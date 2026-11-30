@@ -405,6 +405,23 @@ window.AICH = {
    ]
   },
   {
+   "id": "raport-z-plikow",
+   "etykieta": "Raport z kilku plików",
+   "cytat": "Co tydzień składam ten sam raport z kilku plików przed zarządem. Zasady mam w głowie, więc nikt mnie w tym nie zastąpi. A zabiera mi to za dużo czasu.",
+   "obszar": "technologia",
+   "wyjdziesz": [
+    "Prototyp w Twoim ChatGPT albo Copilocie, zbudowany na Twoich plikach w trakcie rozmowy.",
+    "Zasady, które dziś masz w głowie, spisane tak, żeby narzędzie mogło z nich korzystać.",
+    "Plan dalszych kroków i uwagi eksperta do Twojej kolejnej wersji w ciągu 14 dni."
+   ],
+   "kto": [
+    {
+     "ekspert": "tomasz-kerber",
+     "dlaczego": "Prowadzi software house i nadal programuje, więc zbuduje z Tobą prototyp na Twoich plikach i pokaże, jak go rozwijać."
+    }
+   ]
+  },
+  {
    "id": "reczna-robota",
    "etykieta": "Ręczna robota w Excelu",
    "cytat": "Mój zespół co miesiąc spędza dwa dni na uzgadnianiu wyciągów bankowych z księgowaniem. Wszystko ręcznie, w Excelu. Słyszę, że AI to zrobi. Tylko czy to zadanie dla czatu, dla formuły, czy dla IT?",

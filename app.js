@@ -271,7 +271,7 @@
     var e = OSOBY[SPRAWY[id].kto[0].ekspert];
     var punkty = n.punkty;
     return '<div class="arkusz-tresc">' +
-      '<div class="arkusz-glowka"><span>' + L('Dyżury AI · notatka po rozmowie', 'AI Clinic Hours · note after the call') + '</span><span>' + h(EN ? 'Call with ' + pelne(e) : 'Rozmowa z ' + e.narzednik) + '</span></div>' +
+      '<div class="arkusz-glowka"><span>' + L('AI Clinic Hours · notatka po rozmowie', 'AI Clinic Hours · note after the call') + '</span><span>' + h(EN ? 'Call with ' + pelne(e) : 'Rozmowa z ' + e.narzednik) + '</span></div>' +
       '<p class="arkusz-et">' + L('Twoje zdanie', 'Your sentence') + '</p><p class="zdanie">' + zdanieHTML(n.zdanie) + '</p>' +
       '<dl class="punkty">' + punkty.map(function (p) { return '<div><dt>' + h(p[0]) + '</dt><dd>' + h(p[1]) + '</dd></div>'; }).join('') + '</dl>' +
       '<div class="arkusz-stopka"><span>' + L('Tylko dla Ciebie', 'Only for you') + '</span><span class="parafa"><span>' + L('ekspert', 'expert') + '</span><span class="sr">' + esc(pelne(e)) + '</span>' +
@@ -445,6 +445,7 @@
     'wlasna-praca': 'My team already uses AI and I don’t. Where do I start?',
     'zostajemy-w-tyle': 'Are we really falling behind, or do our competitors just talk about it better?',
     'koszty-bez-efektow': 'What do I show the board instead of the number of people who logged in?',
+    'raport-z-plikow': 'Every week I put together the same report from several files. Can AI do it for me?',
     'reczna-robota': 'Reconciling statements by hand in Excel: a job for a chatbot, a formula or IT?',
     'drugie-podejscie': 'How do we try AI a second time when people roll their eyes after the first?',
     'rachunek-za-ai': 'Why is the AI invoice fifteen thousand when we planned eight?',
@@ -461,6 +462,7 @@
     'wlasna-praca': 'Zespół już używa AI, a ja nie. Od czego zacząć?',
     'zostajemy-w-tyle': 'Czy naprawdę zostajemy w tyle, czy konkurencja po prostu lepiej o tym opowiada?',
     'koszty-bez-efektow': 'Co pokazać zarządowi zamiast liczby zalogowanych osób?',
+    'raport-z-plikow': 'Co tydzień składam ten sam raport z kilku plików. Czy AI może robić to za mnie?',
     'reczna-robota': 'Ręczne uzgadnianie wyciągów w Excelu: zadanie dla czatu, dla formuły czy dla działu IT?',
     'drugie-podejscie': 'Jak podejść do AI drugi raz, skoro po pierwszym ludzie przewracają oczami?',
     'rachunek-za-ai': 'Skąd faktura na piętnaście tysięcy za AI, skoro planowaliśmy osiem?',
@@ -472,7 +474,7 @@
   var POZIOMY = {
     ja: ['pilotaz', 'budzet', 'wlasna-praca', 'zostajemy-w-tyle', 'koszty-bez-efektow'],
     zespol: ['licencje', 'zespol-sie-boi', 'drugie-podejscie'],
-    procesy: ['oferta', 'it-blokuje', 'reczna-robota', 'rachunek-za-ai', 'za-wczesnie', 'kupic-czy-zbudowac']
+    procesy: ['oferta', 'it-blokuje', 'raport-z-plikow', 'reczna-robota', 'rachunek-za-ai', 'za-wczesnie', 'kupic-czy-zbudowac']
   };
   var KLUCZE_POZ = ['ja', 'zespol', 'procesy'];
   var GDZIE = {};
@@ -494,7 +496,7 @@
       '<button class="pyt" type="button" id="' + bid + '" aria-expanded="false" aria-controls="' + rid + '">' +
       '<span class="pyt-t">' + esc(sklad(PYTANIA[id])) + '</span><span class="pyt-znak" aria-hidden="true"></span></button>' +
       '<div class="odp" id="' + rid + '" role="region" aria-labelledby="' + bid + '"><div class="odp-w"><div class="odp-in">' +
-      '<div class="odp-l"><p class="etyk">Po godzinie masz:</p><ul class="masz">' +
+      '<div class="odp-l"><p class="etyk">' + L('Po godzinie masz:', 'After the hour you have:') + '</p><ul class="masz">' +
       s.wyjdziesz.map(function (w) { return '<li>' + h(w) + '</li>'; }).join('') + '</ul></div>' +
       ktoHTML(e) + '</div></div></div></li>';
   }
@@ -635,7 +637,7 @@
       '<a class="przycisk karta-przycisk" href="' + esc(rezerwacja(e)) + '">' + L('Umów godzinę · ', 'Book an hour · ') + kwota(CENA) + L(' netto', NBSP + '+ VAT') + '</a></div></li>';
   }
   // The last card: more experts are coming (no name, no photo).
-  var WKROTCE = '<li class="karta karta-wkrotce"><div class="karta-wkrotce-ramka" aria-hidden="true"><svg viewBox="0 0 88 88" focusable="false"><circle cx="44" cy="33" r="11"/><path d="M24 74c1.8-13 9.8-20.5 20-20.5S62.2 61 64 74"/></svg></div>' +
+  var WKROTCE = '<li class="karta karta-wkrotce"><div class="karta-wkrotce-ramka" aria-hidden="true"><svg viewBox="0 0 88 110" focusable="false" class="kol-postac"><use href="#ty-1" x="14" y="50" width="60" height="60" transform="translate(88 0) scale(-1 1)"/></svg></div>' +
     '<p class="karta-wkrotce-t">' + L('Wkrótce kolejni eksperci', 'More experts coming soon') + '</p></li>';
   var karty = $('#karty');
   if (karty) karty.innerHTML = KOLEJ.map(kartaHTML).join('') + WKROTCE;
