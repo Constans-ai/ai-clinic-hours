@@ -158,107 +158,154 @@
     return osoba(a).kolejnosc - osoba(b).kolejnosc;
   });
 
-  /* ---------------------------------------------------------- the sample notes (runda-6/notatka) */
+  /* ---------------------------------------------------------- the sample issues, before the call and after the hour (runda-6/notatka) */
   /* {…} marks the words the pencil underlines. „Do działu IT” and „Jeśli dalej” only where the matter has them
      in dane.js (shortened, weekdays only). The first screen shows the first three parts. */
   var NOTATKI_EN = {
     pilotaz: {
+      typ: 'decyzja',
       zdanie: 'On Thursday the board asks whether we go ahead with the pilot. I don’t want to walk in with {‘it depends’}.',
       punkty: [
         ['What I say', 'We go further: one team, eight weeks. Budget for this stage only.'],
         ['What I don’t claim', 'That the assistant will cut handling time across the whole company.'],
         ['What I do by Wednesday', 'Three measures of success and one page for the board.'],
-        ['For IT', 'Please send a sample of tickets without personal data, by Monday.'],
-        ['If you go further', 'After the board decides, a call about the vendor’s offer. That is a separate booking.']
+        ['For IT', 'Please send a sample of tickets without personal data, by Monday.']
+      ]
+    },
+    'wlasna-praca': {
+      typ: 'prototyp',
+      zdanie: 'My team already works with AI, and I don’t really. I want AI to make me {a to-do list} from my email and calendar every morning.',
+      punkty: [
+        ['What works', 'A morning to-do list from my email and calendar. We made the first one together on screen.'],
+        ['What I don’t claim', 'That AI answers my email for me. The decisions are mine.'],
+        ['What I do tomorrow morning', 'I make the list without help, following the steps from the call.'],
+        ['What I don’t paste in', 'Client data.']
+      ]
+    },
+    'zostajemy-w-tyle': {
+      typ: 'odpowiedz',
+      zdanie: 'Competitors say they have AI across the whole company. I don’t know if we’re falling behind or if {they’re just better at talking about it}.',
+      punkty: [
+        ['What I know', 'We are not falling behind. People already use AI, each on their own.'],
+        ['What I don’t claim', 'That we must have AI across the whole company by the end of the year.'],
+        ['What I do this month', 'I ask the team who uses AI, for what and in which tool.'],
+        ['What I skip', 'Competing with rivals on LinkedIn posts.']
       ]
     },
     licencje: {
+      typ: 'decyzja',
       zdanie: '150 people in sales have Copilot; maybe twenty use it. In January my boss will ask {whether we keep paying}.',
       punkty: [
         ['What I say', 'For six weeks we look at what is holding people back.'],
         ['What I don’t claim', 'That the whole sales team will use Copilot in January.'],
         ['What I do on Monday', 'Two salespeople show the team how they work with Copilot.'],
-        ['For IT', 'Please send the license usage report for the last 90 days, by Friday.'],
-        ['If you go further', 'Before the renewal, a call about the results and how many licenses to renew.']
+        ['For IT', 'Please send the license usage report for the last 90 days, by Friday.']
+      ]
+    },
+    'reczna-robota': {
+      typ: 'prototyp',
+      zdanie: 'Every month my team spends two days reconciling bank statements with the books. Is this a job {for a chatbot, a formula or IT}?',
+      punkty: [
+        ['What works', 'A first version of a spreadsheet script, built during the call on one month of statements.'],
+        ['What I don’t claim', 'That the script replaces accounting. A person still checks the exceptions.'],
+        ['What I do this week', 'The team compares the script’s result with the manual reconciliation.'],
+        ['For IT', 'Please set up a regular export of bank statements to CSV.']
       ]
     },
     oferta: {
+      typ: 'decyzja',
       zdanie: 'The vendor wants a two-year signature. I don’t know how to check whether it will work {on our contracts}.',
       punkty: [
         ['What I say', 'We buy contract analysis only, for three months.'],
         ['What I don’t claim', 'That the demo result will repeat here.'],
         ['What I do tomorrow', 'I send the vendor three questions. We sign after the answers.'],
-        ['For IT', 'Check where the vendor keeps the data and whether they will sign a data processing agreement.'],
-        ['If you go further', 'After the trial, a call about the results and the contract terms. That is a separate booking.']
+        ['For IT', 'Check where the vendor keeps the data and whether they will sign a data processing agreement.']
       ]
     },
     budzet: {
+      typ: 'decyzja',
       zdanie: 'In three weeks I put an AI figure into the budget. Fifty thousand or {half a million}?',
       punkty: [
         ['What I say', 'A starting amount; more only after the first measurement.'],
         ['What I don’t claim', 'That we know today what AI will cost us in a year.'],
         ['What I do by Friday', 'I split the amount into licenses, projects and people’s time.']
       ]
-    },
-    'wlasna-praca': {
-      zdanie: 'My team already works with AI, and I don’t really. I want AI to make me {a to-do list} from my email and calendar every morning.',
-      punkty: [
-        ['What I say', 'I start with one task: the morning to-do list.'],
-        ['What I don’t claim', 'That AI answers my email for me. The decisions are mine.'],
-        ['What I do tomorrow morning', 'I make the list following the steps from the call, one by one.']
-      ]
     }
   };
   var NOTATKI = {
     pilotaz: {
+      typ: 'decyzja',
       zdanie: 'W czwartek zarząd pyta, czy idziemy dalej z pilotażem. Nie chcę przyjść z {«to zależy»}.',
       punkty: [
         ['Co mówię', 'Idziemy dalej: jeden zespół, osiem tygodni. Budżet tylko na ten etap.'],
         ['Czego nie twierdzę', 'Że asystent skróci czas obsługi w całej firmie.'],
         ['Co robię do środy', 'Trzy miary sukcesu i jedna strona dla zarządu.'],
-        ['Do działu IT', 'Prosimy o próbkę zgłoszeń bez danych osobowych, do poniedziałku.'],
-        ['Jeśli dalej', 'Po decyzji zarządu rozmowa o ofercie dostawcy. To osobna rezerwacja.']
+        ['Do działu IT', 'Prosimy o próbkę zgłoszeń bez danych osobowych, do poniedziałku.']
+      ]
+    },
+    'wlasna-praca': {
+      typ: 'prototyp',
+      zdanie: 'Mój zespół już pracuje z AI, a ja nie bardzo. Chcę, żeby AI co rano robiło mi {listę spraw} z maili i kalendarza.',
+      punkty: [
+        ['Co działa', 'Poranna lista spraw z maili i kalendarza. Pierwszą zrobiliśmy razem na ekranie.'],
+        ['Czego nie twierdzę', 'Że AI odpowiada za mnie na maile. Decyzje są moje.'],
+        ['Co robię jutro rano', 'Robię listę bez pomocy, według instrukcji z rozmowy.'],
+        ['Czego nie wklejam', 'Danych klientów.']
+      ]
+    },
+    'zostajemy-w-tyle': {
+      typ: 'odpowiedz',
+      zdanie: 'Konkurencja chwali się, że ma AI w całej firmie. Nie wiem, czy zostajemy w tyle, czy {oni lepiej o tym opowiadają}.',
+      punkty: [
+        ['Co wiem', 'Nie zostajemy w tyle. Ludzie już korzystają z AI, tylko każdy na własną rękę.'],
+        ['Czego nie twierdzę', 'Że do końca roku musimy mieć AI w całej firmie.'],
+        ['Co robię w tym miesiącu', 'Pytam zespół, kto korzysta z AI, do czego i w jakim narzędziu.'],
+        ['Co pomijam', 'Licytację z konkurencją na posty.']
       ]
     },
     licencje: {
+      typ: 'decyzja',
       zdanie: 'Copilota ma 150 osób w sprzedaży, używa go może dwadzieścia. W styczniu szef zapyta, {czy płacimy dalej}.',
       punkty: [
         ['Co mówię', 'Przez sześć tygodni sprawdzamy, co blokuje ludzi.'],
         ['Czego nie twierdzę', 'Że w styczniu z Copilota skorzysta cała sprzedaż.'],
         ['Co robię w poniedziałek', 'Dwóch handlowców pokazuje zespołowi pracę z Copilotem.'],
-        ['Do działu IT', 'Prosimy o raport użycia licencji z ostatnich 90 dni, do piątku.'],
-        ['Jeśli dalej', 'Przed odnowieniem rozmowa o wynikach i o tym, ile licencji przedłużyć.']
+        ['Do działu IT', 'Prosimy o raport użycia licencji z ostatnich 90 dni, do piątku.']
+      ]
+    },
+    'reczna-robota': {
+      typ: 'prototyp',
+      zdanie: 'Zespół co miesiąc spędza dwa dni na uzgadnianiu wyciągów z księgowaniem. Czy to zadanie {dla czatu, formuły czy IT}?',
+      punkty: [
+        ['Co działa', 'Pierwsza wersja skryptu w arkuszu, zrobiona w trakcie rozmowy na wyciągach z jednego miesiąca.'],
+        ['Czego nie twierdzę', 'Że skrypt zastąpi księgowość. Wyjątki dalej sprawdza człowiek.'],
+        ['Co robię w tym tygodniu', 'Zespół porównuje wynik skryptu z ręcznym uzgodnieniem.'],
+        ['Do działu IT', 'Prosimy o stały eksport wyciągów do pliku CSV.']
       ]
     },
     oferta: {
+      typ: 'decyzja',
       zdanie: 'Dostawca chce podpisu na dwa lata. Nie wiem, jak sprawdzić, czy to zadziała {na naszych umowach}.',
       punkty: [
         ['Co mówię', 'Kupujemy tylko analizę umów, na trzy miesiące.'],
         ['Czego nie twierdzę', 'Że wynik z demo powtórzy się u nas.'],
         ['Co robię jutro', 'Wysyłam dostawcy trzy pytania. Podpis po odpowiedziach.'],
-        ['Do działu IT', 'Sprawdźcie, gdzie dostawca trzyma dane i czy podpisze umowę powierzenia.'],
-        ['Jeśli dalej', 'Po próbie rozmowa o wynikach i warunkach umowy. To osobna rezerwacja.']
+        ['Do działu IT', 'Sprawdźcie, gdzie dostawca trzyma dane i czy podpisze umowę powierzenia.']
       ]
     },
     budzet: {
+      typ: 'decyzja',
       zdanie: 'Za trzy tygodnie wpisuję do budżetu kwotę na AI. Pięćdziesiąt tysięcy czy {pół miliona}?',
       punkty: [
         ['Co mówię', 'Kwota na start, więcej dopiero po pierwszym pomiarze.'],
         ['Czego nie twierdzę', 'Że dziś wiemy, ile AI będzie nas kosztować za rok.'],
         ['Co robię do piątku', 'Dzielę kwotę na licencje, projekty i czas ludzi.']
       ]
-    },
-    'wlasna-praca': {
-      zdanie: 'Mój zespół już pracuje z AI, a ja nie bardzo. Chcę, żeby AI co rano robiło mi {listę spraw} z maili i kalendarza.',
-      punkty: [
-        ['Co mówię', 'Zaczynam od jednego zadania: porannej listy spraw.'],
-        ['Czego nie twierdzę', 'Że AI odpowiada za mnie na maile. Decyzje są moje.'],
-        ['Co robię jutro rano', 'Robię listę według instrukcji z rozmowy, krok po kroku.']
-      ]
     }
   };
   if (EN) NOTATKI = NOTATKI_EN;
-  var KOLEJ_NOTATEK = ['pilotaz', 'licencje', 'oferta', 'budzet', 'wlasna-praca'];
+  var KOLEJ_NOTATEK = ['pilotaz', 'wlasna-praca', 'zostajemy-w-tyle', 'licencje', 'reczna-robota', 'oferta', 'budzet'];
+  var TYPY = EN ? { decyzja: 'a decision', prototyp: 'a prototype', odpowiedz: 'an answer' } : { decyzja: 'decyzja', prototyp: 'prototyp', odpowiedz: 'odpowiedź' };
   var KRESKA = '<svg class="kreska" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">' +
     '<path pathLength="1" d="M3 8.4C30 6.6 58 9.6 92 7.7S158 5.6 197 7.2"/>' +
     '<path class="druga" pathLength="1" d="M22 11.1C64 9.7 122 11.5 183 9.6"/></svg>';
@@ -271,8 +318,9 @@
     var e = OSOBY[SPRAWY[id].kto[0].ekspert];
     var punkty = n.punkty;
     return '<div class="arkusz-tresc">' +
-      '<div class="arkusz-glowka"><span>' + L('Dyżury AI · notatka po rozmowie', 'AI Clinic Hours · note after the call') + '</span><span>' + h(EN ? 'Call with ' + pelne(e) : 'Rozmowa z ' + e.narzednik) + '</span></div>' +
-      '<p class="arkusz-et">' + L('Twoje zdanie', 'Your sentence') + '</p><p class="zdanie">' + zdanieHTML(n.zdanie) + '</p>' +
+      '<div class="arkusz-glowka"><span>' + L('Wynik: ', 'Result: ') + TYPY[n.typ] + '</span><span>' + h(EN ? 'Call with ' + pelne(e) : 'Rozmowa z ' + e.narzednik) + '</span></div>' +
+      '<p class="arkusz-et">' + L('Przed rozmową', 'Before the call') + '</p><p class="zdanie">' + zdanieHTML(n.zdanie) + '</p>' +
+      '<p class="arkusz-et">' + L('Po godzinie', 'After the hour') + '</p>' +
       '<dl class="punkty">' + punkty.map(function (p) { return '<div><dt>' + h(p[0]) + '</dt><dd>' + h(p[1]) + '</dd></div>'; }).join('') + '</dl>' +
       '<div class="arkusz-stopka"><span>' + L('Tylko dla Ciebie', 'Only for you') + '</span><span class="parafa"><span>' + L('ekspert', 'expert') + '</span><span class="sr">' + esc(pelne(e)) + '</span>' +
       '<span class="parafa-litery" aria-hidden="true">' + esc(podpis(e)) + '</span></span></div></div>';
@@ -494,7 +542,7 @@
       '<button class="pyt" type="button" id="' + bid + '" aria-expanded="false" aria-controls="' + rid + '">' +
       '<span class="pyt-t">' + esc(sklad(PYTANIA[id])) + '</span><span class="pyt-znak" aria-hidden="true"></span></button>' +
       '<div class="odp" id="' + rid + '" role="region" aria-labelledby="' + bid + '"><div class="odp-w"><div class="odp-in">' +
-      '<div class="odp-l"><p class="etyk">Po godzinie masz:</p><ul class="masz">' +
+      '<div class="odp-l"><p class="etyk">' + L('Po godzinie masz:', 'After the hour you have:') + '</p><ul class="masz">' +
       s.wyjdziesz.map(function (w) { return '<li>' + h(w) + '</li>'; }).join('') + '</ul></div>' +
       ktoHTML(e) + '</div></div></div></li>';
   }

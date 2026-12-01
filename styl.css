@@ -482,6 +482,11 @@ html:not(.js) .modul-panel:not(:first-child) { display: none; }
   font-size: clamp(19px, 1.5vw, 21px); line-height: 1.45; color: var(--tekst); letter-spacing: -.005em;
 }
 .po-co-n { padding-top: .2em; font-size: 13px; font-weight: 600; color: var(--cichy); font-variant-numeric: tabular-nums; }
+.po-co-blok { grid-area: po-co; }
+.po-co-t { display: block; font-weight: 600; }
+.po-co-d { display: block; margin-top: 6px; font-size: 16.5px; line-height: 1.55; letter-spacing: 0; }
+.po-co-dopisek { margin-top: 18px; font-size: 15px; line-height: 1.5; color: var(--cichy); }
+.arkusz-et + .punkty { margin-top: 10px; }
 
 /* ---------------------------------------------------------------- 4. experts */
 /* v8: a sideways row. The row reaches the screen edges (so a card can slide out of sight), its padding keeps the first
@@ -733,6 +738,7 @@ html:not(.js) .modul-panel:not(:first-child) { display: none; }
   .parafa-litery { font-size: 22px; }
   .po-co { margin-top: 0; }
   .po-co li { padding: 16px 0 18px; font-size: 18px; grid-template-columns: 28px minmax(0, 1fr); }
+  .po-co-d { font-size: 15.5px; }
 
   /* experts: a sideways row of compact cards (photo, name, area, proof, next slot, button), the next one showing */
   .karty { --g: 16px; grid-auto-columns: 86%; }

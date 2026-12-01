@@ -28,6 +28,14 @@
   var DNI_DLUGIE = ['niedziela', 'poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota'];
   var MIESIACE_DOP = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 
+  // English pages (lang="en") get English day and month names and the price in euro.
+  var EN = document.documentElement.getAttribute('lang') === 'en';
+  if (EN) {
+    DNI_KROTKIE = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    DNI_DLUGIE = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    MIESIACE_DOP = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  }
+
   function p2(n) { return (n < 10 ? '0' : '') + n; }
   function dzienId(d) { return d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()); }
   function terminId(d) { return dzienId(d) + 'T' + p2(d.getHours()) + ':' + p2(d.getMinutes()); }
@@ -117,7 +125,7 @@
       return w.od.getDate() + ' ' + MIESIACE_DOP[w.od.getMonth()] + ' - ' + w.do.getDate() + ' ' + MIESIACE_DOP[w.do.getMonth()];
     },
     termin: function (t) { return format.dzienDlugi(t.start) + ', ' + format.zakres(t); },        // wtorek, 17 listopada, 10:00-11:00
-    kwota: function (n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' zł'; } // 1 000 zł
+    kwota: function (n) { return EN ? 'EUR ' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' zł'; } // 1 000 zł, EUR 200
   };
 
   root.AICH_TERMINY = {

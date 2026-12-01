@@ -1,6 +1,6 @@
 # AI Clinic Hours (Dyżury AI)
 
-> Prywatne rozmowy 1:1 online dla zarządów, dyrektorów i właścicieli firm: 60 minut w cztery oczy z ekspertem AI, którego lider wybiera z imienia i nazwiska. Bez nagrywania. Po rozmowie notatka na jedną stronę w ciągu godziny, tylko dla osoby, która rozmawiała. Cena: 800 zł netto (984 zł brutto) za rozmowę. Prowadzi Constans z Warszawy.
+> Prywatne rozmowy 1:1 online dla zarządów, dyrektorów i właścicieli firm: 60 minut w cztery oczy z ekspertem AI, którego lider wybiera z imienia i nazwiska. Bez nagrywania. Po rozmowie: prototyp, decyzja albo odpowiedź, a ustalenia na piśmie w ciągu godziny, tylko dla osoby, która rozmawiała. Cena: 800 zł netto (984 zł brutto) za rozmowę. Właściciel serwisu: Human Touch Ewa Lechowska, Warszawa, NIP 5222721470. Rozmowy prowadzą partnerzy Constans.
 
 ## Usługa
 
@@ -21,5 +21,5 @@
 
 ## Strony
 
-- [Strona główna](https://constans-ai.github.io/ai-clinic-hours/): jak działa rozmowa, pytania liderów, przykładowa notatka, eksperci i cena.
+- [Strona główna](https://constans-ai.github.io/ai-clinic-hours/): jak działa rozmowa, pytania liderów, przykład sprawy przed rozmową i po godzinie, eksperci i cena.
 - [English version](https://constans-ai.github.io/ai-clinic-hours/en/): the same site in English.
