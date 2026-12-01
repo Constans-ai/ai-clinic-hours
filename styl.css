@@ -789,3 +789,6 @@ html:not(.js) .modul-panel:not(:first-child) { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* v6: split paragraphs */
+.faq-lista details p:not(:last-child) { padding-bottom: 12px; }
