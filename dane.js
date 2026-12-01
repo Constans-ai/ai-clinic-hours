@@ -87,7 +87,7 @@ window.AICH = {
    "imie": "Bartek",
    "nazwisko": "Lechowski",
    "narzednik": "Bartkiem Lechowskim",
-   "rezerwacja": "",
+   "rezerwacja": "https://app.zencal.io/o/ai-clinic-hours/bartek-lechowski/rozmowa-11-z-bartkiem-lechowskim?lang=pl",
    "narzednik_imie": "Bartkiem",
    "dopelniacz_imie": "Bartka",
    "rola": "Partner Constans",

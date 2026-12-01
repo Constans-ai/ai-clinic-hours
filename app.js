@@ -632,7 +632,7 @@
       '<p class="karta-sprawy"><span class="karta-et">' + L('Najczęściej bierze', 'Most often helps with') + '</span>' +
       jego.slice(0, 3).map(function (id) { return '<span class="nb">' + h(SPRAWY[id].etykieta) + '</span>'; }).join('<span class="sep" aria-hidden="true">' + NBSP + '· </span>') + '</p>' +
       '<div class="karta-dol">' + (najblizszy(k) ? '<p class="karta-termin"><span class="karta-et">' + L('Najbliższy termin:', 'Next free hour:') + '</span> ' + h(kiedy(najblizszy(k))) + '</p>' : '') +
-      '<a class="przycisk karta-przycisk" href="' + esc(rezerwacja(e)) + '">' + L('Umów godzinę · ', 'Book an hour · ') + kwota(CENA) + L(' netto', NBSP + '+ VAT') + '</a></div></li>';
+      '<a class="przycisk karta-przycisk" href="' + esc(rezerwacja(e)) + '">' + L('Umów godzinę · ', 'Book an hour · ') + kwota(CENA) + L(' netto', NBSP + 'net') + '</a></div></li>';
   }
   // The last card: more experts are coming (no name, no photo).
   var WKROTCE = '<li class="karta karta-wkrotce"><div class="karta-wkrotce-ramka" aria-hidden="true"><svg viewBox="0 0 88 88" focusable="false"><circle cx="44" cy="33" r="11"/><path d="M24 74c1.8-13 9.8-20.5 20-20.5S62.2 61 64 74"/></svg></div>' +

@@ -87,7 +87,7 @@ window.AICH = {
    "imie": "Bartek",
    "nazwisko": "Lechowski",
    "narzednik": "Bartek Lechowski",
-   "rezerwacja": "",
+   "rezerwacja": "https://app.zencal.io/o/ai-clinic-hours/bartek-lechowski/rozmowa-11-z-bartkiem-lechowskim?lang=en",
    "narzednik_imie": "Bartek",
    "dopelniacz_imie": "Bartek",
    "rola": "Constans partner",
@@ -614,7 +614,7 @@ window.AICH = {
     "60 minutes online, one on one",
     "No recording",
     "Note within an hour",
-    "EUR 200 + VAT, VAT invoice"
+    "EUR 200 net, VAT invoice"
    ],
    "notatka_nad": "This is how a call ends. An example with a made-up issue",
    "notatka_prowadzi": "An issue like this goes to",
