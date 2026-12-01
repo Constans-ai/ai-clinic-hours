@@ -12,7 +12,7 @@ window.AICH = {
    "seo": "strategia AI dla zarządu"
   },
   "adopcja": {
-   "etykieta": "Ludzie i adopcja AI",
+   "etykieta": "Zespół i zmiana",
    "seo": "adopcja AI w zespole"
   },
   "technologia": {
@@ -26,7 +26,7 @@ window.AICH = {
    "imie": "Piotr",
    "nazwisko": "Bombol",
    "narzednik": "Piotrem Bombolem",
-   "rezerwacja": "",
+   "rezerwacja": "https://app.zencal.io/o/ai-clinic-hours/piotr-bombol/rozmowa-11-z-piotrem-bombolem?lang=pl",
    "narzednik_imie": "Piotrem",
    "dopelniacz_imie": "Piotra",
    "rola": "Partner Constans",
@@ -37,8 +37,7 @@ window.AICH = {
    "linkedin": "https://www.linkedin.com/in/piotrbombol/",
    "jednym_zdaniem": "Pomaga zarządom ustalić, od czego zacząć z AI, ile na to wydać i czego jeszcze nie obiecywać.",
    "jezyki": [
-    "polski",
-    "angielski"
+    "polski"
    ],
    "branze": [
     "finanse",
@@ -75,7 +74,7 @@ window.AICH = {
     }
    ],
    "nie_dla": {
-    "tekst": "Piotr nie jest właściwą osobą, jeśli potrzebujesz technicznej oceny systemu lub oferty albo planu rozmowy z zespołem, który nie chce pracować z AI.",
+    "tekst": "Nie przychodź do Piotra, jeśli potrzebujesz technicznej oceny systemu lub oferty albo planu rozmowy z zespołem, który nie chce pracować z AI.",
     "zamiast": [
      "tomasz-kerber",
      "bartek-lechowski"
@@ -91,75 +90,57 @@ window.AICH = {
    "rezerwacja": "",
    "narzednik_imie": "Bartkiem",
    "dopelniacz_imie": "Bartka",
-   "rola": "Współzałożyciel Constans",
+   "rola": "Partner Constans",
    "obszar": "adopcja",
    "kolejnosc": 2,
    "zdjecie": "img/bartek.jpg",
    "zdjecie_alt": "Bartek Lechowski",
    "linkedin": "https://www.linkedin.com/in/bartoszlechowski/",
-   "jednym_zdaniem": "Pomaga liderom sprawić, żeby zespół naprawdę pracował z AI: od pierwszego zadania po zespół, w którym część pracy robią agenci AI.",
+   "jednym_zdaniem": "Pomaga liderom ustalić, jak zespół ma zacząć pracować z AI: kto pierwszy, od jakiego zadania i co powiedzieć tym, którzy się boją.",
    "jezyki": [
-    "polski",
-    "angielski"
+    "polski"
    ],
    "branze": [
     "handel",
     "FMCG",
-    "telekomunikacja",
-    "finanse",
-    "media",
-    "dystrybucja farmaceutyczna"
+    "telekomunikacja"
    ],
    "wie_o": [
     "adopcja AI",
-    "agenci AI w zespole",
-    "AI w obsłudze klienta",
     "zmiana organizacyjna",
     "doświadczenie klienta",
     "przywództwo w zmianie"
    ],
    "dowody": [
     {
-     "tekst": "W Constans prowadzi adopcję AI w zespołach klientów, między innymi program z dyżurami AI w pięciu działach dużej firmy finansowej."
+     "tekst": "W Constans odpowiada za wdrażanie AI w zespołach klientów: żeby ludzie zaczęli korzystać z narzędzi, które firma już ma."
     },
     {
-     "tekst": "Prowadzi trzymiesięczny program AI dla liderów zespołów obsługi klienta: cztery zachowania lidera ćwiczone na ich własnej pracy, a potem osiem tygodni we własnych zespołach."
+     "tekst": "Ponad 18 lat na najwyższych stanowiskach w IKEA, Danone, Mars, PLAY i Empiku."
     },
     {
-     "tekst": "Buduje dla firm zespoły agentów AI, rola po roli."
+     "tekst": "Odpowiadał za P&L ponad 540 mln euro."
     },
     {
-     "tekst": "Ponad 18 lat na najwyższych stanowiskach w IKEA, Danone, Mars, Nutricii, PLAY i Empiku. 9 branż, 55 krajów."
-    },
-    {
-     "tekst": "Jako członek zarządu IKEA Retail Polska odpowiadał za biznes o przychodach ponad 540 mln euro rocznie i zespół 750 osób."
-    },
-    {
-     "tekst": "Transformacja, którą współprowadził w IKEA, zmieniła sposób pracy 4500 osób: nowa rola sprzedawcy i rekrutacja pod nastawienie, nie tylko pod umiejętności. Satysfakcja klientów wzrosła z 58 do 67, najwyżej w historii badań IKEA, a wzrost sprzedaży przyspieszył z 7% do 16% rocznie."
-    },
-    {
-     "tekst": "Obsługa klienta i call center podlegały mu w Nutricii, IKEA i Empiku. W PLAY odpowiadał za transformację doświadczeń klientów: w dziewięć miesięcy NPS wzrósł o 183%."
-    },
-    {
-     "tekst": "Znalazł się w zestawieniu Global CX Top 50 i jest jurorem International Customer Experience Awards 2026. Jest współautorem pierwszego polskiego podręcznika o customer experience, który PWN wyda w 2027 roku, i autorem przygotowywanej książki „Building AI-Confident Teams”."
+     "tekst": "W PLAY wskaźnik NPS wzrósł o 183%."
     }
    ],
    "liczby": [
     {
-     "wartosc": "4500",
-     "opis": "osób w IKEA, które zmieniły sposób pracy"
+     "wartosc": "18+ lat",
+     "opis": "na najwyższych stanowiskach: IKEA, Danone, Mars, PLAY, Empik"
     },
     {
-     "wartosc": "+16%",
-     "opis": "wzrostu sprzedaży IKEA rok do roku, wcześniej 7%"
+     "wartosc": "540 mln €",
+     "opis": "P&L, za który odpowiadał"
     },
     {
-     "wartosc": "5 działów",
-     "opis": "firmy finansowej w jednym programie adopcji AI"
+     "wartosc": "+183%",
+     "opis": "NPS w PLAY"
     }
    ],
    "nie_dla": {
-    "tekst": "Bartek nie jest właściwą osobą, jeśli potrzebujesz technicznej oceny oferty, sprawdzenia, czy agenci AI zadziałają w Waszych systemach, albo zdania dla zarządu o budżecie i planie AI.",
+    "tekst": "Nie przychodź do Bartka, jeśli potrzebujesz technicznej oceny oferty albo zdania dla zarządu o budżecie i planie AI.",
     "zamiast": [
      "tomasz-kerber",
      "piotr-bombol"
@@ -183,8 +164,7 @@ window.AICH = {
    "linkedin": "https://www.linkedin.com/in/tomasz-kerber/",
    "jednym_zdaniem": "Pomaga sprawdzić, czy narzędzie AI zadziała na danych Twojej firmy, ile będzie kosztować jego utrzymanie i co powiedzieć IT.",
    "jezyki": [
-    "polski",
-    "angielski"
+    "polski"
    ],
    "branze": [
     "bankowość",
@@ -222,7 +202,7 @@ window.AICH = {
     }
    ],
    "nie_dla": {
-    "tekst": "Tomasz nie jest właściwą osobą, jeśli sprawa dotyczy ludzi, którzy nie chcą korzystać z AI, albo jeśli potrzebujesz zdania dla zarządu o planie AI całej firmy.",
+    "tekst": "Nie przychodź do Tomasza, jeśli sprawa dotyczy ludzi, którzy nie chcą korzystać z AI, albo jeśli potrzebujesz zdania dla zarządu o planie AI całej firmy.",
     "zamiast": [
      "bartek-lechowski",
      "piotr-bombol"
@@ -310,7 +290,7 @@ window.AICH = {
    "kto": [
     {
      "ekspert": "bartek-lechowski",
-     "dlaczego": "W IKEA współprowadził zmianę sposobu pracy 4500 osób, łącznie z nową rolą sprzedawcy. Wzrost sprzedaży przyspieszył z 7% do 16% rocznie. W Constans prowadzi adopcję AI w zespołach klientów, między innymi w pięciu działach dużej firmy finansowej."
+     "dlaczego": "W Constans odpowiada za to, żeby zespoły klientów zaczęły pracować z AI. Wcześniej przez ponad 18 lat prowadził zespoły w IKEA, Danone, Mars, PLAY i Empiku."
     },
     {
      "ekspert": "piotr-bombol",
@@ -367,7 +347,7 @@ window.AICH = {
    "cytat": "Konkurencja chwali się na LinkedInie, że ma AI w całej firmie. U nas kilka osób używa ChatGPT na własną rękę i na tym koniec. Nie wiem, czy naprawdę zostajemy w tyle, czy oni po prostu lepiej o tym opowiadają.",
    "obszar": "strategia",
    "wyjdziesz": [
-    "Ocenę wprost, gdzie jesteście na tle podobnych firm, które ekspert widział od środka.",
+    "Ocenę wprost, gdzie jesteście w porównaniu z firmami podobnej wielkości.",
     "Trzy pytania do zespołu, z których dowiesz się, kto i do czego już używa AI.",
     "Pierwszy krok na ten miesiąc i jedną rzecz, którą możecie spokojnie pominąć."
    ],
@@ -425,23 +405,6 @@ window.AICH = {
    ]
   },
   {
-   "id": "raport-z-plikow",
-   "etykieta": "Raport z kilku plików",
-   "cytat": "Co tydzień składam ten sam raport z kilku plików przed zarządem. Zasady mam w głowie, więc nikt mnie w tym nie zastąpi. A zabiera mi to za dużo czasu.",
-   "obszar": "technologia",
-   "wyjdziesz": [
-    "Prototyp w Twoim ChatGPT albo Copilocie, zbudowany na Twoich plikach w trakcie rozmowy.",
-    "Zasady, które dziś masz w głowie, spisane tak, żeby narzędzie mogło z nich korzystać.",
-    "Plan dalszych kroków i uwagi eksperta do Twojej kolejnej wersji w ciągu 14 dni."
-   ],
-   "kto": [
-    {
-     "ekspert": "tomasz-kerber",
-     "dlaczego": "Prowadzi software house i nadal programuje, więc zbuduje z Tobą prototyp na Twoich plikach i pokaże, jak go rozwijać."
-    }
-   ]
-  },
-  {
    "id": "reczna-robota",
    "etykieta": "Ręczna robota w Excelu",
    "cytat": "Mój zespół co miesiąc spędza dwa dni na uzgadnianiu wyciągów bankowych z księgowaniem. Wszystko ręcznie, w Excelu. Słyszę, że AI to zrobi. Tylko czy to zadanie dla czatu, dla formuły, czy dla IT?",
@@ -471,7 +434,7 @@ window.AICH = {
    "kto": [
     {
      "ekspert": "bartek-lechowski",
-     "dlaczego": "W IKEA współprowadził zmianę, która objęła 4500 osób, w tym wiele z długim stażem. Dziś prowadzi program AI dla liderów, w którym liderzy ćwiczą rozmowę z osobą, która się boi."
+     "dlaczego": "W Constans prowadzi wdrażanie AI w zespołach klientów, a wcześniej w IKEA, PLAY i Empiku przeprowadzał zespoły przez duże zmiany."
     },
     {
      "ekspert": "piotr-bombol",
@@ -555,7 +518,7 @@ window.AICH = {
    "kto": [
     {
      "ekspert": "bartek-lechowski",
-     "dlaczego": "Sam kiedyś pokazał całą zmianę naraz i poległ: za dużo w jednym momencie. Wie, co drugie podejście musi zrobić inaczej."
+     "dlaczego": "Odpowiadał za P&L ponad 540 mln euro i prowadził zmiany w dużych firmach."
     },
     {
      "ekspert": "piotr-bombol",
@@ -601,125 +564,6 @@ window.AICH = {
     {
      "ekspert": "piotr-bombol",
      "kiedy": "gdy decyzja zależy od planu AI całej firmy."
-    }
-   ]
-  },
-  {
-   "id": "obsluga-klienta",
-   "etykieta": "AI w obsłudze klienta",
-   "cytat": "W marcu wprowadzamy asystenta AI do contact center. Zarząd liczy na krótsze rozmowy. Konsultanci myślą, że to pierwszy krok do zwolnień, a ja nie wiem, jak przyjmą to klienci.",
-   "obszar": "adopcja",
-   "wyjdziesz": [
-    "Które sprawy klientów oddajecie AI najpierw, a które zostają przy ludziach, i dlaczego.",
-    "Dwa, trzy momenty, w których bot kosztuje Was więcej, niż oszczędza.",
-    "Co mówisz konsultantom pierwszego dnia i jaki wskaźnik klienta raportujesz obok czasu rozmowy."
-   ],
-   "kto": [
-    {
-     "ekspert": "bartek-lechowski",
-     "dlaczego": "Obsługa klienta i call center podlegały mu w Nutricii, IKEA i Empiku. W PLAY NPS wzrósł o 183% w dziewięć miesięcy. Dziś w Constans wprowadza AI do zespołów obsługi klienta i prowadzi program AI dla liderów zespołów obsługi klienta."
-    }
-   ]
-  },
-  {
-   "id": "agenci-ai",
-   "etykieta": "Agenci AI w zespole",
-   "cytat": "Dostawca mówi, że agenci AI przejmą połowę pracy mojego back office. Może. Ale nikt nie umie mi powiedzieć, kto wtedy co robi, kto sprawdza agentów i co mam powiedzieć dwunastu osobom z tego zespołu.",
-   "obszar": "adopcja",
-   "wyjdziesz": [
-    "Mapę pracy zespołu: co idzie do agenta, co zostaje przy ludziach, co się zmienia.",
-    "Pierwszą rolę do przebudowy i osobę, która sprawdza pracę agentów.",
-    "Co mówisz ludziom, których praca się zmieni, zanim zaczną się plotki."
-   ],
-   "kto": [
-    {
-     "ekspert": "bartek-lechowski",
-     "dlaczego": "W Constans buduje dla firm zespoły agentów AI, rola po roli: które zadania przejmują agenci, kto ich sprawdza i co w tym czasie robią ludzie."
-    }
-   ]
-  },
-  {
-   "id": "dyrektorzy-mowia-tak",
-   "etykieta": "Dyrektorzy mówią „tak”",
-   "cytat": "Na każdym spotkaniu zarządu moi dyrektorzy mówią AI «tak». Trzy miesiące później ich zespoły pracują dokładnie tak samo. Nikt nie jest przeciw. Nikt tego nie robi.",
-   "obszar": "adopcja",
-   "wyjdziesz": [
-    "Trzy możliwe powody, dla których zmiana zatrzymuje się na dyrektorach, do sprawdzenia w tym miesiącu.",
-    "O co prosisz każdego dyrektora zamiast o „tak”: jedno zadanie, jedna osoba, jedna data.",
-    "Jedną rzecz, którą zmieniasz w tym, jak prowadzisz, bo zespoły bardziej patrzą na to, co robisz, niż słuchają, co mówisz."
-   ],
-   "kto": [
-    {
-     "ekspert": "bartek-lechowski",
-     "dlaczego": "Siedział w zarządzie IKEA Retail Polska, kiedy zmiana docierała do 4500 osób. Zna różnicę między tym, co dyrektorzy mówią przy stole, a tym, co dociera do ich zespołów. Dziś prowadzi program AI dla liderów, w którym zamieniają swoje „tak” w cotygodniowy nawyk."
-    }
-   ]
-  },
-  {
-   "id": "role-nie-pasuja",
-   "etykieta": "Role, które przestały pasować",
-   "cytat": "Połowę tego, co rok temu robili moi analitycy, AI robi dziś w kilka minut. Ich zakresy obowiązków, cele i to, jak rekrutujemy, zostały bez zmian. Już nie wiem, czego mam od nich oczekiwać.",
-   "obszar": "adopcja",
-   "wyjdziesz": [
-    "Co zmieniasz najpierw: rolę, cele czy rekrutację, i dlaczego w tej kolejności.",
-    "Opis nowej roli w jednym akapicie, prostymi słowami, do sprawdzenia z zespołem.",
-    "Jeden cel do usunięcia i jeden do dodania, z datą sprawdzenia."
-   ],
-   "kto": [
-    {
-     "ekspert": "bartek-lechowski",
-     "dlaczego": "W IKEA współprowadził zmianę sposobu pracy 4500 osób. Była w niej nowa rola sprzedawcy i rekrutacja pod nastawienie, nie tylko pod umiejętności."
-    }
-   ]
-  },
-  {
-   "id": "trzydziesci-pomyslow",
-   "etykieta": "Trzydzieści pomysłów, dwa miejsca",
-   "cytat": "Po warsztacie z AI zespoły przysłały nam trzydzieści pomysłów. Każdy brzmi dobrze. Pieniędzy i ludzi mamy na dwa. Cokolwiek wybiorę, ktoś poczuje się pominięty.",
-   "obszar": "adopcja",
-   "wyjdziesz": [
-    "Dwa pomysły na start, wybrane po tym, gdzie ludzie tracą najwięcej czasu i nerwów.",
-    "Co mówisz autorom pozostałych 28, żeby dalej przysyłali pomysły.",
-    "Trzy pytania, przez które przechodzi każdy nowy pomysł, zanim trafi na Twoje biurko."
-   ],
-   "kto": [
-    {
-     "ekspert": "bartek-lechowski",
-     "dlaczego": "Widział, jak papierowa ulotka wygrywa z technologią beaconów, a projekt o fakturach, którego nikt nie chciał, staje się wizytówką całej zmiany. Wybiera tam, gdzie ludzie męczą się najbardziej, a nie tam, gdzie technologia jest najnowsza."
-    }
-   ]
-  },
-  {
-   "id": "poza-biurkiem",
-   "etykieta": "AI poza biurkiem",
-   "cytat": "Większość moich ludzi pracuje w sklepach i magazynach, nie przy biurkach. Cała rozmowa o AI dotyczy pracy biurowej. Jeśli AI będzie tylko dla centrali, przepaść między nami a halą jeszcze urośnie.",
-   "obszar": "adopcja",
-   "wyjdziesz": [
-    "Pierwsze zadanie dla ludzi w sklepie albo magazynie, w którym AI oszczędzi im czas jeszcze w tym miesiącu.",
-    "Jak narzędzie do nich trafi: przez ich telefon, wspólny terminal czy kierownika zmiany.",
-    "Co kierownik zmiany mówi na porannej odprawie, w pięciu zdaniach."
-   ],
-   "kto": [
-    {
-     "ekspert": "bartek-lechowski",
-     "dlaczego": "Zmiana, którą współprowadził w IKEA Retail Polska, objęła 4500 osób, od sklepów po centralę. Doświadczeniem klienta kierował też w Empiku i PLAY, obu z dużymi sieciami salonów."
-    }
-   ]
-  },
-  {
-   "id": "wiedza-u-kilku",
-   "etykieta": "Wiedza o AI zostaje u kilku osób",
-   "cytat": "Trzy osoby w moim zespole świetnie pracują z AI. Zbudowały sobie własne narzędzia. Nikt inny nie wie, co robią, i nikt ich nie pyta.",
-   "obszar": "adopcja",
-   "wyjdziesz": [
-    "Co w tym tygodniu pokazujesz zespołowi ze swojej pracy, razem z tym, co nie wyszło.",
-    "Pięć minut co tydzień na spotkaniu, które i tak macie.",
-    "Osobę, która dostaje rolę uczącego, i to, co mówisz, kiedy dziękujesz jej przy zespole."
-   ],
-   "kto": [
-    {
-     "ekspert": "bartek-lechowski",
-     "dlaczego": "Prowadzi program AI dla liderów zbudowany wokół dokładnie tego problemu. Lider pokazuje swoją pracę z AI, robi z niej cotygodniowy nawyk i daje osobom, które umieją, rolę i czas na uczenie innych."
     }
    ]
   }
@@ -782,7 +626,7 @@ window.AICH = {
     "lista_aria": "Sprawy, z którymi przychodzą liderzy",
     "filtr_aria": "Pokaż sprawy z obszaru",
     "filtr_wszystkie": "Wszystkie",
-    "wyjdziesz": "Zwykle po godzinie masz:",
+    "wyjdziesz": "Po godzinie masz:",
     "z_kim": "Z kim",
     "zarezerwuj": "Zarezerwuj godzinę z",
     "druga_osoba": "Druga osoba:",
@@ -986,7 +830,7 @@ window.AICH = {
    "zarezerwuj": "Zarezerwuj godzinę z",
    "zarezerwuj_krotko": "Zarezerwuj",
    "przyjdz": "Przyjdź do",
-   "przyjdz_lead": "Cytaty to typowe sprawy, z którymi przychodzą liderzy, a nie słowa konkretnych klientów. Przy każdej widzisz, co zwykle masz po godzinie.",
+   "przyjdz_lead": "Przy każdej sprawie widzisz, co masz po godzinie.",
    "liczby": "Doświadczenie w liczbach",
    "nie_przychodz": "Kiedy lepiej iść **do kogoś innego.**",
    "zamiast": "Wtedy lepiej",

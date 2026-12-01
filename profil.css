@@ -323,7 +323,3 @@
   .p-portret { width: 96px; }
   .p-imie { font-size: 28px; }
 }
-
-/* v6: split paragraphs */
-.p-skrot-akapit + .p-skrot-akapit { margin-top: .7em; }
-.p-faq details p:not(:last-child) { padding-bottom: 12px; }
